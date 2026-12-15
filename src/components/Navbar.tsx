@@ -11,30 +11,36 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('inicio');
 
-  // Detect scroll to style navbar and trigger scroll-spy
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-
+      setIsScrolled(window.scrollY > 24);
       const sections = ['inicio', 'diagnostico', 'servicos', 'solucoes-profissionais', 'portfolio', 'beneficios', 'depoimentos', 'contato'];
-      const scrollPosition = window.scrollY + 200;
-
+      const position = window.scrollY + 180;
       for (const section of sections) {
-        const el = document.getElementById(section);
-        if (el) {
-          const top = el.offsetTop;
-          const height = el.offsetHeight;
-          if (scrollPosition >= top && scrollPosition < top + height) {
-            setActiveSection(section);
-            break;
-          }
+        const element = document.getElementById(section);
+        if (element && position >= element.offsetTop && position < element.offsetTop + element.offsetHeight) {
+          setActiveSection(section);
+          break;
         }
       }
     };
-
-    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setIsOpen(false);
+    };
+    document.addEventListener('keydown', closeOnEscape);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.removeEventListener('keydown', closeOnEscape);
+      document.body.style.overflow = '';
+    };
+  }, [isOpen]);
 
   const navLinks = [
     { name: 'Início', href: '#inicio', id: 'inicio' },
@@ -42,95 +48,56 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
     { name: 'Diagnóstico', href: '#diagnostico', id: 'diagnostico' },
     { name: 'Soluções', href: '#solucoes-profissionais', id: 'solucoes-profissionais' },
     { name: 'Portfólio', href: '#portfolio', id: 'portfolio' },
-    { name: 'Benefícios', href: '#beneficios', id: 'beneficios' },
-    { name: 'Depoimentos', href: '#depoimentos', id: 'depoimentos' },
+    { name: 'Diferenciais', href: '#beneficios', id: 'beneficios' },
+    { name: 'Processo', href: '#depoimentos', id: 'depoimentos' },
     { name: 'Contato', href: '#contato', id: 'contato' },
   ];
 
+  const handleQuote = () => {
+    setIsOpen(false);
+    onOpenQuote();
+  };
+
   return (
-    <nav
-      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 w-full ${
-        isScrolled
-          ? 'bg-brand-primary/80 backdrop-blur-md border-b border-white/5 py-3 shadow-[0_5px_30px_rgba(0,0,0,0.4)]'
-          : 'bg-transparent py-5'
-      }`}
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-14">
-          
-          {/* Logo element */}
-          <a href="#inicio" className="flex items-center focus:outline-none" aria-label="Ir para o topo">
-            <Logo iconSize={32} />
-          </a>
+    <nav className={`fixed inset-x-0 top-0 z-40 w-full transition-all duration-300 ${isScrolled ? 'border-b border-white/[0.08] bg-[#080b10]/90 py-2.5 shadow-[0_12px_40px_rgba(0,0,0,.28)] backdrop-blur-2xl' : 'bg-gradient-to-b from-[#080b10]/70 to-transparent py-4'}`}>
+      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <a href="#inicio" onClick={() => setIsOpen(false)} className="flex shrink-0 items-center rounded-lg focus-visible:outline-none" aria-label="Gencypop — início">
+          <Logo iconSize={32} />
+        </a>
 
-          {/* Desktop navigation menu */}
-          <div className="hidden lg:flex items-center gap-8">
-            {navLinks.map((link) => (
-              <a
-                key={link.id}
-                href={link.href}
-                className={`text-sm font-medium tracking-wide transition-colors duration-200 hover:text-[#00befc] relative py-1 ${
-                  activeSection === link.id ? 'text-[#00befc]' : 'text-gray-300'
-                }`}
-              >
-                {link.name}
-                {activeSection === link.id && (
-                  <span className="absolute bottom-0 left-0 w-2/3 h-0.5 bg-gradient-to-r from-pop-blue to-pop-green rounded-full" />
-                )}
-              </a>
-            ))}
-          </div>
-
-          {/* CTA Header Button */}
-          <div className="hidden lg:flex items-center">
-            <button
-              id="header-cta-btn"
-              onClick={onOpenQuote}
-              className="flex items-center gap-1.5 bg-gradient-to-r from-pop-blue to-[#0072b5] hover:brightness-110 text-white text-xs font-bold px-5 py-2.5 rounded-full transition-all duration-200 shadow-[0_4px_15px_rgba(0,190,252,0.2)] hover:shadow-[0_4px_25px_rgba(0,190,252,0.4)] active:scale-95 cursor-pointer"
-            >
-              Solicitar Orçamento
-              <ArrowUpRight size={14} className="stroke-[2.5]" />
-            </button>
-          </div>
-
-          {/* Mobile hamburger menu toggle */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden text-gray-300 hover:text-white hover:bg-white/5 p-2 rounded-xl transition-colors cursor-pointer"
-            aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
-            aria-expanded={isOpen}
-          >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
-        </div>
-      </div>
-
-      {/* Mobile panel menu */}
-      {isOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-[60px] glass-effect border-b border-white/5 p-6 shadow-2xl flex flex-col gap-4 z-40">
+        <div className="hidden items-center gap-5 xl:flex">
           {navLinks.map((link) => (
-            <a
-              key={link.id}
-              href={link.href}
-              onClick={() => setIsOpen(false)}
-              className={`text-base font-medium py-2 rounded-xl transition-colors ${
-                activeSection === link.id ? 'text-[#00befc] bg-[#00befc]/5 px-4 font-bold' : 'text-gray-300 px-4'
-              }`}
-            >
+            <a key={link.id} href={link.href} className={`relative py-2 text-[12px] font-semibold tracking-wide transition-colors hover:text-white ${activeSection === link.id ? 'text-[#55c9f5]' : 'text-gray-400'}`}>
               {link.name}
+              {activeSection === link.id && <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-gradient-to-r from-[#38bdf8] to-[#8bdc65]" />}
             </a>
           ))}
-          
-          <button
-            onClick={() => {
-              setIsOpen(false);
-              onOpenQuote();
-            }}
-            className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-pop-blue to-[#0072b5] text-white font-bold py-3 rounded-xl transition-all shadow-[0_4px_15px_rgba(0,190,252,0.2)] hover:shadow-[0_4px_25px_rgba(0,190,252,0.4)] mt-2 cursor-pointer text-sm"
-          >
-            Solicitar Orçamento
-            <ArrowUpRight size={16} />
+        </div>
+
+        <div className="hidden xl:block">
+          <button onClick={onOpenQuote} className="inline-flex items-center gap-2 rounded-full border border-[#38bdf8]/30 bg-[#38bdf8] px-5 py-2.5 text-xs font-extrabold text-[#06111a] shadow-[0_8px_28px_rgba(56,189,248,.2)] transition-all hover:-translate-y-0.5 hover:bg-[#72d5ff]">
+            Solicitar orçamento <ArrowUpRight size={15} />
           </button>
+        </div>
+
+        <button onClick={() => setIsOpen(!isOpen)} className="rounded-xl border border-white/10 bg-white/[0.04] p-2.5 text-gray-200 transition hover:border-white/20 hover:bg-white/10 xl:hidden" aria-label={isOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={isOpen} aria-controls="mobile-navigation">
+          {isOpen ? <X size={21} /> : <Menu size={21} />}
+        </button>
+      </div>
+
+      {isOpen && (
+        <div id="mobile-navigation" className="fixed inset-0 top-[72px] z-40 overflow-y-auto border-t border-white/10 bg-[#080b10]/[.98] px-5 pb-8 pt-5 backdrop-blur-2xl xl:hidden">
+          <div className="mx-auto flex max-w-xl flex-col gap-1">
+            {navLinks.map((link, index) => (
+              <a key={link.id} href={link.href} onClick={() => setIsOpen(false)} className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-base font-semibold transition ${activeSection === link.id ? 'bg-[#38bdf8]/10 text-[#70d4fb]' : 'text-gray-300 hover:bg-white/[0.05] hover:text-white'}`}>
+                <span>{link.name}</span><span className="text-xs text-gray-600">0{index + 1}</span>
+              </a>
+            ))}
+            <button onClick={handleQuote} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#38bdf8] px-5 py-4 text-sm font-extrabold text-[#06111a]">
+              Solicitar orçamento <ArrowUpRight size={17} />
+            </button>
+            <p className="mt-4 text-center text-xs text-gray-500">Vamos conversar sobre o próximo passo do seu negócio.</p>
+          </div>
         </div>
       )}
     </nav>
