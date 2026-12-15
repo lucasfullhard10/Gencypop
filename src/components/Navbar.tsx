@@ -39,6 +39,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
   const navLinks = [
     { name: 'Início', href: '#inicio', id: 'inicio' },
     { name: 'Serviços', href: '#servicos', id: 'servicos' },
+    { name: 'Diagnóstico', href: '#diagnostico', id: 'diagnostico' },
     { name: 'Soluções', href: '#solucoes-profissionais', id: 'solucoes-profissionais' },
     { name: 'Portfólio', href: '#portfolio', id: 'portfolio' },
     { name: 'Benefícios', href: '#beneficios', id: 'beneficios' },
