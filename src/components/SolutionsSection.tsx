@@ -109,10 +109,10 @@ const PACKAGES: SolutionPackage[] = [
     medal: '⭐',
     medalColor: 'text-[#00befc]',
     isPopular: true,
-    badge: '⭐ MAIS VENDIDO',
+    badge: 'DESTAQUE',
     badgeStyle: 'from-[#00befc] to-blue-600 text-white shadow-[0_0_15px_rgba(0,190,252,0.4)] animate-pulse',
     cardStyle: 'border-[#00befc]/50 bg-[#0c1622]/90 shadow-[0_0_40px_rgba(0,190,252,0.18)] hover:border-[#00befc] scale-[1.02] lg:scale-[1.04] z-10 ring-2 ring-[#00befc]/20',
-    description: 'Nossa solução campeã de vendas. Desenvolvimento completo com foco total em posicionamento, conversão e credibilidade.',
+    description: 'Uma opção completa para negócios que buscam fortalecer posicionamento, conversão e credibilidade.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Profissional de R$ 1.297 (Mais Vendido). Meu objetivo é...',
     benefits: [
       { text: 'Design Premium Ultra Exclusivo', iconType: 'design' },
