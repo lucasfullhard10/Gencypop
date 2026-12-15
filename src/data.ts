@@ -139,7 +139,7 @@ export const SERVICES: Service[] = [
     name: 'Google Meu Negócio & SEO Local',
     slug: 'google-meu-negocio',
     shortDesc: 'Apareça no topo das buscas do Google na sua região e conquiste clientes organicamente.',
-    longDesc: 'Configuramos, otimizamos e posicionamos seu perfil do Google Meu Negócio / Maps. Através de técnicas de SEO focado, garantimos que sua empresa seja encontrada por quem está ativamente buscando seus serviços na sua cidade.',
+    longDesc: 'Configuramos, otimizamos e posicionamos seu perfil do Google Meu Negócio / Maps. Aplicamos boas práticas de SEO local para facilitar que pessoas da sua região encontrem sua empresa nas buscas.',
     iconName: 'MapPin',
     placeholderText: 'Qual o ramo de atividade da sua empresa de nível regional e em qual cidade atua?',
     features: ['Otimização completa de palavras-chave', 'Estratégia para atração de avaliações', 'Geolocalização estratégica no Maps', 'Visual altamente profissional'],
@@ -156,7 +156,7 @@ export const BENEFITS: Benefit[] = [
   {
     id: 'fast-delivery',
     title: 'Entrega Rápida',
-    description: 'Nossa metodologia ágil de onboarding e setup garante projetos de alta excelência entregues no prazo acordado.',
+    description: 'Planejamento de etapas e prioridades para manter o desenvolvimento organizado e alinhado ao prazo combinado.',
     iconName: 'Activity'
   },
   {
@@ -192,13 +192,13 @@ export const BENEFITS: Benefit[] = [
   {
     id: 'seo-optimized',
     title: 'SEO Otimizado',
-    description: 'Estruturação semântica, meta tags estratégicas e otimização de velocidade para garantir indexação privilegiada nos buscadores.',
+    description: 'Estrutura semântica, metadados e boas práticas técnicas para facilitar a leitura e indexação pelos buscadores.',
     iconName: 'Award'
   },
   {
     id: 'high-performance',
     title: 'Alta Performance',
-    description: 'Atinja nota máxima no Google Mobile/Desktop PageSpeed Insights. Performance máxima em desempenho de renderização.',
+    description: 'Boas práticas de carregamento, estrutura e otimização para uma experiência mais fluida em diferentes dispositivos.',
     iconName: 'Gauge'
   }
 ];
