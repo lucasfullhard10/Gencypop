@@ -415,15 +415,15 @@ export default function App() {
             className="glass-effect p-8 md:p-14 rounded-3xl glow-card shadow-2xl flex flex-col items-center"
           >
             <span className="text-xs font-extrabold uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-pop-blue via-pop-green to-pop-orange bg-white/5 h-auto px-4 py-1.5 rounded-full border border-white/5 mb-6 select-none">
-              Fórmula do Sucesso
+              Vamos construir o próximo passo
             </span>
             
             <h2 id="final-cta-title" className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight mb-4 max-w-3xl">
-              Pronto para levar sua empresa para outro nível?
+              Sua próxima ideia pode se tornar uma solução digital.
             </h2>
             
             <p className="text-base md:text-lg text-gray-300 max-w-2xl leading-relaxed mb-8">
-              Solicite um orçamento sem compromisso e descubra como podemos transformar sua presença digital.
+              Conte o que sua empresa precisa. Vamos entender o cenário e indicar um caminho possível.
             </p>
 
             <button
@@ -452,17 +452,9 @@ export default function App() {
                 Desenvolvimento de sites, lojas virtuais, sistemas e automações digitais sob medida para empresas e profissionais.
               </p>
               
-              {/* Social Media Link Icons */}
-              <div className="flex items-center gap-4 mt-6">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Ir para Instagram">
-                  <Instagram size={18} />
-                </a>
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Ir para Facebook">
-                  <Facebook size={18} />
-                </a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Ir para LinkedIn">
-                  <Linkedin size={18} />
-                </a>
+              <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-[#59d533]/20 bg-[#59d533]/[0.06] px-3 py-2 text-[11px] font-semibold text-gray-300">
+                <span className="h-2 w-2 rounded-full bg-[#59d533] shadow-[0_0_12px_rgba(89,220,101,.7)]" />
+                Atendimento comercial pelo WhatsApp
               </div>
             </div>
 
@@ -479,13 +471,13 @@ export default function App() {
                   <a href="#servicos" className="text-gray-400 hover:text-white transition-colors">Serviços</a>
                 </li>
                 <li>
-                  <a href="#portfolio" className="text-gray-400 hover:text-white transition-colors">Portfólio Casos</a>
+                  <a href="#portfolio" className="text-gray-400 hover:text-white transition-colors">Projetos demonstrativos</a>
                 </li>
                 <li>
                   <a href="#beneficios" className="text-gray-400 hover:text-white transition-colors">Diferenciais</a>
                 </li>
                 <li>
-                  <a href="#depoimentos" className="text-gray-400 hover:text-white transition-colors">Depoimentos</a>
+                  <a href="#depoimentos" className="text-gray-400 hover:text-white transition-colors">Nosso processo</a>
                 </li>
               </ul>
             </div>
