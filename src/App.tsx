@@ -11,14 +11,13 @@ import {
   Mail
 } from 'lucide-react';
 
-import { SERVICES, BENEFITS, PROJECTS, TESTIMONIALS } from './data';
+import { SERVICES, BENEFITS, PROJECTS } from './data';
 import { Service } from './types';
 import { Logo } from './components/Logo';
 import { Navbar } from './components/Navbar';
 import { ServiceCard } from './components/ServiceCard';
 import { BenefitItem } from './components/BenefitItem';
 import { PortfolioCard } from './components/PortfolioCard';
-import { TestimonialCard } from './components/TestimonialCard';
 import { QuoteModal } from './components/QuoteModal';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { SolutionsSection } from './components/SolutionsSection';
@@ -92,9 +91,9 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6"
               >
-                Sua Empresa Merece um{' '}
+                Tecnologia que transforma{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-pop-blue via-pop-green to-pop-orange drop-shadow-sm">
-                  Site Profissional
+                  a rotina da sua empresa
                 </span>
               </motion.h1>
 
@@ -105,8 +104,7 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="text-base sm:text-lg md:text-xl text-gray-300 font-medium leading-relaxed max-w-2xl mb-8"
               >
-                Criamos sites modernos, surpreendentemente rápidos e totalmente preparados para{' '}
-                <span className="text-white border-b-2 border-pop-blue/30 font-semibold">vender mais todos os dias</span>. Transformamos suas ideias em negócios digitais de absoluto sucesso.
+                Desenvolvemos sites, lojas virtuais e sistemas personalizados para simplificar processos, fortalecer sua presença digital e ajudar seu negócio a evoluir com tecnologia.
               </motion.p>
 
               {/* Dual CTA Buttons */}
@@ -143,18 +141,18 @@ export default function App() {
                 className="flex flex-wrap items-center gap-x-8 gap-y-3 mt-12 border-t border-white/5 pt-8 w-full"
               >
                 <div className="flex flex-col">
-                  <span className="text-2xl font-black text-white leading-none">100%</span>
-                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Responsivo & Fluido</span>
+                  <span className="text-2xl font-black text-white leading-none">Sob medida</span>
+                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Soluções para sua realidade</span>
                 </div>
                 <div className="w-px h-8 bg-white/10 hidden sm:block" />
                 <div className="flex flex-col">
-                  <span className="text-2xl font-black text-white leading-none">ULTRA</span>
-                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Nota 100 no PageSpeed</span>
+                  <span className="text-2xl font-black text-white leading-none">Ponta a ponta</span>
+                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Da ideia à publicação</span>
                 </div>
                 <div className="w-px h-8 bg-white/10 hidden sm:block" />
                 <div className="flex flex-col">
-                  <span className="text-2xl font-black text-[#59d533] leading-none">24h</span>
-                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Suporte Ativo</span>
+                  <span className="text-2xl font-black text-[#59d533] leading-none">Próximo</span>
+                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Atendimento humanizado</span>
                 </div>
               </motion.div>
             </div>
@@ -359,7 +357,7 @@ export default function App() {
               </h2>
             </div>
             <p className="text-gray-400 text-sm md:text-base max-w-md leading-relaxed mt-4 md:mt-0">
-              Conheça alguns dos projetos entregues pela nossa equipe. Design estético premium e integridade técnica absoluta.
+              Conheça exemplos de soluções e conceitos digitais. Cada projeto é pensado para atender objetivos e necessidades específicas.
             </p>
           </div>
 
@@ -376,32 +374,28 @@ export default function App() {
         </div>
       </section>
 
-      {/* 7. DEPOIMENTOS (TESTIMONIALS SECTION) */}
+      {/* 7. COMO TRABALHAMOS */}
       <section id="depoimentos" className="py-24 relative border-t border-white/5 bg-[#080b0f]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-pop-blue bg-[#00befc]/10 px-4 py-1.5 rounded-full select-none">
-              Histórias de Sucesso
-            </span>
-            <h2 id="testimonials-section-title" className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mt-4 mb-4 leading-tight select-none">
-              O que Dizem Nossos Clientes
-            </h2>
-            <p className="text-sm md:text-base text-gray-400">
-              A satisfação dos nossos parceiros de negócios é a garantia do nosso profissionalismo. Confira relatos de projetos reais.
-            </p>
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-pop-blue bg-[#00befc]/10 px-4 py-1.5 rounded-full">Nosso processo</span>
+            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-4 mb-4">Clareza em cada etapa do projeto</h2>
+            <p className="text-sm md:text-base text-gray-400">Você acompanha a evolução da solução desde a primeira conversa até a publicação.</p>
           </div>
-
-          {/* Testimonials slider / rows */}
-          <div id="testimonials-grid" className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {TESTIMONIALS.map((testimonial) => (
-              <TestimonialCard
-                key={testimonial.id}
-                testimonial={testimonial}
-              />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { number: '01', title: 'Entendimento', description: 'Conhecemos sua empresa, seus desafios e o resultado que você espera alcançar.' },
+              { number: '02', title: 'Planejamento', description: 'Definimos escopo, prioridades, investimento e prazos antes de começar.' },
+              { number: '03', title: 'Desenvolvimento', description: 'Construímos a solução com acompanhamento e validações ao longo do caminho.' },
+              { number: '04', title: 'Entrega', description: 'Apresentamos o projeto, orientamos a utilização e alinhamos o suporte.' }
+            ].map((step) => (
+              <div key={step.number} className="rounded-2xl border border-white/10 bg-white/[0.025] p-6 hover:border-[#00befc]/30 hover:bg-white/[0.04] transition-all">
+                <span className="text-sm font-black tracking-widest text-[#00befc]">{step.number}</span>
+                <h3 className="mt-5 text-lg font-bold text-white">{step.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-400">{step.description}</p>
+              </div>
             ))}
           </div>
-
         </div>
       </section>
 
