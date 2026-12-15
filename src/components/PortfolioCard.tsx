@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ExternalLink, Layers } from 'lucide-react';
+import { ArrowUpRight, Layers, MessageCircle } from 'lucide-react';
 import { Project } from '../types';
 
 interface PortfolioCardProps {
@@ -61,14 +61,24 @@ export const PortfolioCard: React.FC<PortfolioCardProps> = ({ project, onOpenQuo
           </div>
         </div>
 
-        {/* Call to action element */}
-        <button
-          onClick={onOpenQuote}
-          className="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl text-xs font-bold text-gray-300 bg-white/5 hover:bg-white/10 hover:text-[#00befc] border border-white/10 hover:border-[#00befc]/20 transition-all cursor-pointer select-none"
-        >
-          <span>Estudar Projeto Semelhante</span>
-          <ExternalLink size={12} />
-        </button>
+        <div className="mt-auto grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {project.link && (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-[#38bdf8]/25 bg-[#38bdf8]/[0.08] px-4 py-3 text-xs font-bold text-[#8bdcff] transition hover:border-[#38bdf8]/50 hover:bg-[#38bdf8]/[0.14]"
+            >
+              Ver demonstração <ArrowUpRight size={14} />
+            </a>
+          )}
+          <button
+            onClick={onOpenQuote}
+            className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-xs font-bold text-gray-200 transition hover:border-white/25 hover:bg-white/[0.08] hover:text-white"
+          >
+            Quero um projeto assim <MessageCircle size={14} />
+          </button>
+        </div>
       </div>
     </motion.div>
   );
