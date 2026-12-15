@@ -5,9 +5,6 @@ import {
   Phone,
   Sparkles,
   ArrowUpRight,
-  Linkedin,
-  Instagram,
-  Facebook,
   Mail
 } from 'lucide-react';
 
