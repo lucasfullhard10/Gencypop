@@ -520,10 +520,9 @@ export default function App() {
                 <span className="break-all text-xs">gencypop.suporteaocliente@gmail.com</span>
               </a>
 
-              <div className="text-xs text-gray-400 leading-relaxed mt-2 select-none">
-                <span className="block font-bold text-gray-300">Horário de Atendimento:</span>
-                Segunda a Sábado - 08h às 20h
-              </div>
+              <p className="mt-2 max-w-xs text-xs leading-relaxed text-gray-500">
+                Entre em contato para conversar sobre escopo, prazos e próximos passos do seu projeto.
+              </p>
             </div>
 
           </div>
