@@ -80,7 +80,7 @@ export default function App() {
               >
                 <Sparkles size={14} className="text-[#00befc] animate-spin-pulse" />
                 <span className="text-[11px] font-bold text-gray-200 tracking-widest uppercase">
-                  Agência Digital Premium de Conversão
+                  ESTRATÉGIA • DESIGN • TECNOLOGIA
                 </span>
               </motion.div>
 
@@ -93,7 +93,7 @@ export default function App() {
               >
                 Tecnologia que transforma{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-pop-blue via-pop-green to-pop-orange drop-shadow-sm">
-                  a rotina da sua empresa
+                  ideias em soluções para sua empresa
                 </span>
               </motion.h1>
 
@@ -104,7 +104,7 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="text-base sm:text-lg md:text-xl text-gray-300 font-medium leading-relaxed max-w-2xl mb-8"
               >
-                Desenvolvemos sites, lojas virtuais e sistemas personalizados para simplificar processos, fortalecer sua presença digital e ajudar seu negócio a evoluir com tecnologia.
+                Criamos experiências digitais, lojas virtuais e sistemas sob medida para organizar processos, fortalecer sua marca e abrir novos caminhos para o seu negócio.
               </motion.p>
 
               {/* Dual CTA Buttons */}
@@ -255,10 +255,10 @@ export default function App() {
               Nossos Serviços
             </span>
             <h2 id="service-section-title" className="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-4 mb-4 select-none">
-              Soluções Digitais sob Medida para sua Empresa
+              Tecnologia pensada para a realidade do seu negócio
             </h2>
             <p className="text-base md:text-lg text-gray-400 leading-relaxed">
-              Desenvolvemos produtos digitais elegantes de alta conversão, unindo design sofisticado com integrações tecnológicas robustas.
+              Do primeiro planejamento à publicação: soluções digitais funcionais, bem construídas e preparadas para acompanhar a evolução da sua empresa.
             </p>
           </div>
 
@@ -311,7 +311,7 @@ export default function App() {
                 Seus Diferenciais
               </span>
               <h2 id="benefits-section-title" className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mt-4 mb-6 leading-tight">
-                Por que Escolher a Gency Pop?
+                Por que desenvolver com a Gencypop?
               </h2>
               <p className="text-gray-400 text-base leading-relaxed mb-8">
                 Unimos excelência técnica, prazos transparentes e um design impecável focado no crescimento de negócios e atração orgânica de novos clientes.
@@ -323,7 +323,7 @@ export default function App() {
                 className="flex items-center gap-2 text-white bg-gradient-to-r from-pop-green to-[#359c12] hover:brightness-110 font-bold px-7 py-3.5 rounded-2xl transition-all shadow-[0_4px_20px_rgba(89,213,51,0.25)] cursor-pointer text-sm"
               >
                 <Phone size={14} className="fill-current" />
-                Agendar Onboarding
+                Conversar com a Gencypop
               </button>
             </div>
 
@@ -353,11 +353,11 @@ export default function App() {
                 Estudo de Casos
               </span>
               <h2 id="portfolio-section-title" className="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-4 leading-none select-none">
-                Nosso Portfólio de Sucesso
+                Projetos demonstrativos e experiências digitais
               </h2>
             </div>
             <p className="text-gray-400 text-sm md:text-base max-w-md leading-relaxed mt-4 md:mt-0">
-              Conheça exemplos de soluções e conceitos digitais. Cada projeto é pensado para atender objetivos e necessidades específicas.
+              Explore alguns projetos demonstrativos e conceitos desenvolvidos para apresentar possibilidades de design, navegação e funcionalidades. Cada solução real é planejada conforme o contexto do cliente.
             </p>
           </div>
 
@@ -449,7 +449,7 @@ export default function App() {
             <div className="col-span-1 md:col-span-1">
               <Logo iconSize={32} />
               <p className="text-xs text-gray-400 mt-4 leading-relaxed">
-                Transformando ideias em negócios digitais de sucesso com alta performance, estética e automações inteligentes.
+                Desenvolvimento de sites, lojas virtuais, sistemas e automações digitais sob medida para empresas e profissionais.
               </p>
               
               {/* Social Media Link Icons */}
@@ -542,7 +542,7 @@ export default function App() {
           {/* Bottom Copyright declaration */}
           <div className="border-t border-white/5 pt-8 mt-8 flex flex-col md:flex-row items-center justify-between text-[11px] text-gray-500">
             <p className="select-none text-center md:text-left">
-              © GENCY POP - Todos os direitos reservados.
+              © GENCYPOP — Todos os direitos reservados.
             </p>
             
             <p className="mt-2 md:mt-0 select-none text-center md:text-right">
