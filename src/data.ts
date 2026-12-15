@@ -205,40 +205,40 @@ export const BENEFITS: Benefit[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: 'proj-1',
-    title: 'Aura Moda Fina',
-    category: 'Loja Virtual',
-    imageUrl: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80',
-    description: 'Plataforma e-commerce para marca de vestuário de alto padrão. Integração de rastreamento avançado de pedidos, Pix dinâmico, checkout sem fricção e filtros inteligentes.',
-    tags: ['React', 'Automação Pix', 'UX Otimizado', 'Mobile First'],
-    link: 'https://aura-fashion.example.com'
+    id: 'demo-nova',
+    title: 'Nova E-commerce Premium',
+    category: 'Loja virtual demonstrativa',
+    imageUrl: '/images/agency/digital-products-showcase.jpg',
+    description: 'Conceito de loja virtual para apresentar uma experiência de compra organizada, visual de produto e navegação adaptada a dispositivos móveis.',
+    tags: ['E-commerce', 'Design responsivo', 'Experiência de compra'],
+    link: 'https://nova-e-commerce-premium.vercel.app/'
   },
   {
-    id: 'proj-2',
-    title: 'Apex Capital',
-    category: 'Site Empresarial',
-    imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
-    description: 'Portal institucional premium para assessoria de investimentos private banking. Linhas visuais sofisticadas, área de simulação de rendimentos e marcação integrada no WhatsApp.',
-    tags: ['Site Institucional', 'Integrações', 'SEO Top 1', 'Lead Box'],
-    link: 'https://apex-capital.example.com'
+    id: 'demo-auren',
+    title: 'Auren Casa',
+    category: 'E-commerce demonstrativo',
+    imageUrl: '/images/agency/web-projects-showcase.jpg',
+    description: 'Projeto demonstrativo de comércio digital com foco em apresentação de catálogo, identidade visual e jornada de navegação.',
+    tags: ['Loja virtual', 'Catálogo', 'UX/UI'],
+    link: 'https://auren-casa.vercel.app/'
   },
   {
-    id: 'proj-3',
-    title: 'Lyra Arquitetura',
-    category: 'Portfólio',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-    description: 'Showcase imersivo dos projetos do escritório paulista de arquitetura e design de interiores. Transições ultra fluidas em grid cinemático de alto luxo.',
-    tags: ['Animação UI', 'Imagens Otimizadas', 'Carregamento < 1s', 'Minimalista'],
-    link: 'https://lyra-arch.example.com'
+    id: 'demo-noma',
+    title: 'Ateliê Noma',
+    category: 'Site institucional demonstrativo',
+    imageUrl: '/images/agency/web-projects-showcase.jpg',
+    description: 'Conceito de presença digital para um estúdio criativo, com apresentação de serviços, linguagem visual e estrutura institucional.',
+    tags: ['Site institucional', 'Identidade digital', 'Responsivo'],
+    link: 'https://atelie-noma-arquitetura-e-interiore.vercel.app/'
   },
   {
-    id: 'proj-4',
-    title: 'Prospecta SaaS',
-    category: 'Landing Page',
-    imageUrl: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
-    description: 'Landing page focada em captação ativa de leads corporativos para plataforma internacional de dados B2B. Aumento demonstrado de 34% na taxa de conversão.',
-    tags: ['Landing Page', 'Copywriting', 'Pixel Meta Ads', 'Autocaptura CRM'],
-    link: 'https://prospecta-saas.example.com'
+    id: 'demo-flow',
+    title: 'GencyFlow',
+    category: 'Automação demonstrativa',
+    imageUrl: '/images/agency/ai-crm-automation.jpg',
+    description: 'Demonstração de uma solução digital voltada à organização de contatos, acompanhamento de processos e automação de tarefas.',
+    tags: ['Automação', 'Painel web', 'Produtividade'],
+    link: 'https://gencyflow.vercel.app/'
   }
 ];
 
