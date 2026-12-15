@@ -1,9 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
   --color-brand-primary: #080b10;
   --color-brand-secondary: #101722;
   --color-pop-blue: #38bdf8;
@@ -24,40 +25,52 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; background: #080b10; color: #f3f4f6; scroll-padding-top: 6rem; }
+  :root { color-scheme: dark; font-synthesis: none; }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6.5rem;
+    background: #080b10;
+    color: #f3f4f6;
+  }
   body {
     margin: 0;
     min-width: 320px;
     overflow-x: hidden;
     font-family: var(--font-sans);
     background:
-      radial-gradient(ellipse at 12% 8%, rgba(56,189,248,.075), transparent 34rem),
-      radial-gradient(ellipse at 88% 36%, rgba(139,220,101,.045), transparent 32rem),
+      radial-gradient(ellipse at 12% 5%, rgba(56,189,248,.085), transparent 34rem),
+      radial-gradient(ellipse at 88% 38%, rgba(139,220,101,.045), transparent 32rem),
       #080b10;
+    color: #f3f4f6;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
+  h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); letter-spacing: -0.035em; }
   button, a { -webkit-tap-highlight-color: transparent; }
-  a:focus-visible, button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 4px; }
-  ::selection { background: rgba(56,189,248,.28); color: white; }
+  button { font: inherit; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
+  }
+  ::selection { background: rgba(56,189,248,.3); color: white; }
 }
 
-::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar { width: 9px; }
 ::-webkit-scrollbar-track { background: #080b10; }
-::-webkit-scrollbar-thumb { background: #263445; border-radius: 999px; }
+::-webkit-scrollbar-thumb { background: #263445; border: 2px solid #080b10; border-radius: 999px; }
 ::-webkit-scrollbar-thumb:hover { background: #3b526b; }
 
 .glass-effect {
-  background: rgba(13, 19, 29, .82);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255,255,255,.08);
+  background: linear-gradient(145deg, rgba(17,25,38,.88), rgba(10,15,23,.78));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,.085);
 }
-.glass-effect-hover { transition: background .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.glass-effect-hover { transition: background .28s ease, border-color .28s ease, box-shadow .28s ease, transform .28s ease; }
 .glass-effect-hover:hover {
-  background: rgba(20, 29, 42, .9);
-  border-color: rgba(56,189,248,.24);
-  box-shadow: 0 18px 48px -24px rgba(56,189,248,.24);
+  background: linear-gradient(145deg, rgba(21,32,47,.96), rgba(12,19,29,.9));
+  border-color: rgba(56,189,248,.28);
+  box-shadow: 0 22px 60px -30px rgba(56,189,248,.3);
 }
 .glow-card { position: relative; isolation: isolate; }
 .glow-card::after {
@@ -66,14 +79,16 @@
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(135deg, rgba(56,189,248,.42), rgba(139,220,101,.16), transparent 65%);
+  background: linear-gradient(135deg, rgba(56,189,248,.5), rgba(139,220,101,.18), rgba(246,185,75,.08) 72%, transparent);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   pointer-events: none;
 }
+section[id], header[id], footer[id] { scroll-margin-top: 6rem; }
 @media (max-width: 640px) {
-  html { scroll-padding-top: 5rem; }
+  html { scroll-padding-top: 5.5rem; }
+  section[id], header[id], footer[id] { scroll-margin-top: 5.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
