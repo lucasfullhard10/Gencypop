@@ -16,7 +16,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
 
-      const sections = ['inicio', 'servicos', 'solucoes-profissionais', 'portfolio', 'beneficios', 'depoimentos', 'contato'];
+      const sections = ['inicio', 'diagnostico', 'servicos', 'solucoes-profissionais', 'portfolio', 'beneficios', 'depoimentos', 'contato'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -97,7 +97,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
           <button
             onClick={() => setIsOpen(!isOpen)}
             className="lg:hidden text-gray-300 hover:text-white hover:bg-white/5 p-2 rounded-xl transition-colors cursor-pointer"
-            aria-label="Abrir menu"
+            aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
+            aria-expanded={isOpen}
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
