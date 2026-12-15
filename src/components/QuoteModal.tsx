@@ -302,7 +302,7 @@ ${description.trim()}`;
                   </button>
 
                   <p className="text-center text-[11px] text-gray-500 leading-relaxed mt-2 select-none">
-                    Suas informações estão salvas. Ao clicar em enviar, abriremos diretamente o WhatsApp para nosso especialista te atender em menos de 10 minutos.
+                    Ao enviar, abriremos o WhatsApp com os dados do seu projeto para facilitar o primeiro atendimento. Suas informações serão compartilhadas somente quando você continuar a conversa.
                   </p>
                 </form>
               </div>
