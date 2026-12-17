@@ -19,6 +19,7 @@ import { QuoteModal } from './components/QuoteModal';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { SolutionsSection } from './components/SolutionsSection';
 import { DiagnosticQuiz } from './components/DiagnosticQuiz';
+import { ProjectShowcase } from './components/ProjectShowcase';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -319,6 +320,9 @@ export default function App() {
 
         </div>
       </section>
+
+      {/* Vitrine visual de soluções demonstrativas */}
+      <ProjectShowcase onRequestProject={handleOpenSolutionQuote} />
 
       {/* 6. PORTFÓLIO SECTION */}
       <section id="portfolio" className="py-24 relative border-t border-white/5">
