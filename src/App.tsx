@@ -201,27 +201,8 @@ export default function App() {
         </div>
       </header>
 
-      {/* Diagnóstico interativo — quiz de captação de leads */}
-      <section id="diagnostico" className="relative border-y border-white/10 bg-[#080d14] py-20 md:py-24">
-        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-          <div className="absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-[#00befc]/10 blur-[120px]" />
-        </div>
-        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto mb-10 max-w-3xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#00befc]/20 bg-[#00befc]/10 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#00befc]">
-              <Sparkles size={14} /> Diagnóstico gratuito
-            </span>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl">
-              Sua empresa está pronta para <span className="bg-gradient-to-r from-pop-blue to-pop-green bg-clip-text text-transparent">crescer?</span>
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-gray-300 sm:text-base">
-              Responda a algumas perguntas rápidas e descubra como a tecnologia pode ajudar seu negócio a ganhar organização, presença digital e novas oportunidades.
-            </p>
-          </div>
-
-          <DiagnosticQuiz />
-        </div>
-      </section>
+      {/* Vitrine visual de soluções demonstrativas */}
+      <ProjectShowcase onRequestProject={handleOpenSolutionQuote} />
 
       {/* 4. SEÇÃO DE SERVIÇOS (SERVICES SECTION) */}
       <section id="servicos" className="py-24 relative border-t border-white/5">
@@ -265,6 +246,28 @@ export default function App() {
             </p>
           </div>
 
+        </div>
+      </section>
+
+      {/* Diagnóstico interativo — quiz de captação de leads */}
+      <section id="diagnostico" className="relative border-y border-white/10 bg-[#080d14] py-20 md:py-24">
+        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+          <div className="absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-[#00befc]/10 blur-[120px]" />
+        </div>
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-10 max-w-3xl text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#00befc]/20 bg-[#00befc]/10 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#00befc]">
+              <Sparkles size={14} /> Diagnóstico gratuito
+            </span>
+            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl">
+              Sua empresa está pronta para <span className="bg-gradient-to-r from-pop-blue to-pop-green bg-clip-text text-transparent">crescer?</span>
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-gray-300 sm:text-base">
+              Responda a algumas perguntas rápidas e descubra como a tecnologia pode ajudar seu negócio a ganhar organização, presença digital e novas oportunidades.
+            </p>
+          </div>
+
+          <DiagnosticQuiz />
         </div>
       </section>
 
@@ -320,9 +323,6 @@ export default function App() {
 
         </div>
       </section>
-
-      {/* Vitrine visual de soluções demonstrativas */}
-      <ProjectShowcase onRequestProject={handleOpenSolutionQuote} />
 
       {/* 6. PORTFÓLIO SECTION */}
       <section id="portfolio" className="py-24 relative border-t border-white/5">
