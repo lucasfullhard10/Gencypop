@@ -18,6 +18,7 @@ import { PortfolioCard } from './components/PortfolioCard';
 import { QuoteModal } from './components/QuoteModal';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { SolutionsSection } from './components/SolutionsSection';
+import { DiagnosticQuiz } from './components/DiagnosticQuiz';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -217,28 +218,7 @@ export default function App() {
             </p>
           </div>
 
-          <div className="mx-auto max-w-5xl overflow-hidden rounded-3xl border border-white/10 bg-[#0d121b] shadow-[0_25px_90px_rgba(0,0,0,0.4)]">
-            <div className="flex flex-col gap-3 border-b border-white/10 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-7">
-              <div>
-                <p className="text-sm font-bold text-white">Diagnóstico empresarial Gencypop</p>
-                <p className="mt-1 text-xs text-gray-400">Leva poucos minutos. Sem compromisso.</p>
-              </div>
-              <span className="w-fit rounded-full border border-[#59d533]/20 bg-[#59d533]/10 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#78e957]">Gratuito</span>
-            </div>
-            <iframe
-              src="https://gencypop-diagnostico-lucas-miranda-s-projects1.vercel.app"
-              title="Quiz de diagnóstico empresarial da Gencypop"
-              className="block w-full bg-[#0a0c10]"
-              style={{ height: "min(1050px, 125vh)", minHeight: "760px", border: 0 }}
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allow="clipboard-write"
-            />
-          </div>
-
-          <p className="mx-auto mt-5 max-w-3xl text-center text-xs leading-relaxed text-gray-500">
-            Se o formulário não carregar no seu navegador, <a href="https://gencypop-diagnostico-lucas-miranda-s-projects1.vercel.app" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#00befc] underline underline-offset-4 hover:text-white">abra o diagnóstico em uma nova janela</a>.
-          </p>
+          <DiagnosticQuiz />
         </div>
       </section>
 
