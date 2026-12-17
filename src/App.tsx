@@ -27,7 +27,7 @@ export default function App() {
   const [selectedService, setSelectedService] = useState<Service | null>(null);
 
   useEffect(() => {
-    const isGuide = window.location.pathname.replace(/\\/+$/, '') === '/guia-digital';
+    const isGuide = window.location.pathname.replace(/\/+$/, '') === '/guia-digital';
     if (isGuide) {
       document.title = 'Guia Digital: Sites, Sistemas e Lojas Virtuais | Gencypop';
       const description = 'Aprenda o que é um site, site institucional, loja virtual, sistema e sistema personalizado. Guia simples da Gencypop para entender soluções digitais.';
@@ -40,7 +40,7 @@ export default function App() {
     }
   }, []);
 
-  if (window.location.pathname.replace(/\\/+$/, '') === '/guia-digital') return <GuiaDigital />;
+  if (window.location.pathname.replace(/\/+$/, '') === '/guia-digital') return <GuiaDigital />;
 
   const handleOpenQuoteWithService = (service: Service) => {
     setSelectedService(service);
