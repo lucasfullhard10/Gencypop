@@ -51,6 +51,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
     { name: 'Diferenciais', href: '#beneficios', id: 'beneficios' },
     { name: 'Processo', href: '#depoimentos', id: 'depoimentos' },
     { name: 'Contato', href: '#contato', id: 'contato' },
+    { name: 'Guia Digital', href: '/guia-digital/', id: 'guia-digital' },
   ];
 
   const handleQuote = () => {
