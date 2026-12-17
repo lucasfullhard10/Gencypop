@@ -9,13 +9,12 @@ import {
   Mail
 } from 'lucide-react';
 
-import { SERVICES, BENEFITS, PROJECTS } from './data';
+import { SERVICES, BENEFITS } from './data';
 import { Service } from './types';
 import { Logo } from './components/Logo';
 import { Navbar } from './components/Navbar';
 import { ServiceCard } from './components/ServiceCard';
 import { BenefitItem } from './components/BenefitItem';
-import { PortfolioCard } from './components/PortfolioCard';
 import { QuoteModal } from './components/QuoteModal';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { SolutionsSection } from './components/SolutionsSection';
@@ -341,37 +340,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* 6. PORTFÓLIO SECTION */}
-      <section id="portfolio" className="py-24 relative border-t border-white/5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
-            <div>
-              <span className="text-xs font-extrabold uppercase tracking-widest text-pop-orange bg-pop-orange/10 px-4.5 py-1.5 rounded-full select-none">
-                Estudo de Casos
-              </span>
-              <h2 id="portfolio-section-title" className="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-4 leading-none select-none">
-                Projetos demonstrativos e experiências digitais
-              </h2>
-            </div>
-            <p className="text-gray-400 text-sm md:text-base max-w-md leading-relaxed mt-4 md:mt-0">
-              Explore alguns projetos demonstrativos e conceitos desenvolvidos para apresentar possibilidades de design, navegação e funcionalidades. Cada solução real é planejada conforme o contexto do cliente.
-            </p>
-          </div>
-
-          <div id="portfolio-grid" className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
-            {PROJECTS.map((project) => (
-              <PortfolioCard
-                key={project.id}
-                project={project}
-                onOpenQuote={handleOpenQuoteGeneral}
-              />
-            ))}
-          </div>
-
-        </div>
-      </section>
-
       {/* 7. COMO TRABALHAMOS */}
       <section id="depoimentos" className="py-24 relative border-t border-white/5 bg-[#080b0f]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -469,7 +437,7 @@ export default function App() {
                   <a href="#servicos" className="text-gray-400 hover:text-white transition-colors">Serviços</a>
                 </li>
                 <li>
-                  <a href="#portfolio" className="text-gray-400 hover:text-white transition-colors">Projetos demonstrativos</a>
+                  <a href="#exemplos" className="text-gray-400 hover:text-white transition-colors">Exemplos de soluções</a>
                 </li>
                 <li>
                   <a href="#beneficios" className="text-gray-400 hover:text-white transition-colors">Diferenciais</a>
