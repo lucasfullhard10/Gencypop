@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gencypop.com.br/sitemap.xml
