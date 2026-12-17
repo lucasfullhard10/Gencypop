@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import { GuiaDigital } from './components/GuiaDigital';
 import { motion } from 'motion/react';
 import {
   ArrowRight,
@@ -24,6 +25,22 @@ import { ProjectShowcase } from './components/ProjectShowcase';
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
   const [selectedService, setSelectedService] = useState<Service | null>(null);
+
+  useEffect(() => {
+    const isGuide = window.location.pathname.replace(/\\/+$/, '') === '/guia-digital';
+    if (isGuide) {
+      document.title = 'Guia Digital: Sites, Sistemas e Lojas Virtuais | Gencypop';
+      const description = 'Aprenda o que é um site, site institucional, loja virtual, sistema e sistema personalizado. Guia simples da Gencypop para entender soluções digitais.';
+      let meta = document.querySelector('meta[name="description"]');
+      if (!meta) { meta = document.createElement('meta'); meta.setAttribute('name', 'description'); document.head.appendChild(meta); }
+      meta.setAttribute('content', description);
+      let canonical = document.querySelector('link[rel="canonical"]');
+      if (!canonical) { canonical = document.createElement('link'); canonical.setAttribute('rel', 'canonical'); document.head.appendChild(canonical); }
+      canonical.setAttribute('href', 'https://gencypop.com.br/guia-digital/');
+    }
+  }, []);
+
+  if (window.location.pathname.replace(/\\/+$/, '') === '/guia-digital') return <GuiaDigital />;
 
   const handleOpenQuoteWithService = (service: Service) => {
     setSelectedService(service);
