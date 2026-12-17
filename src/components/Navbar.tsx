@@ -14,7 +14,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 24);
-      const sections = ['inicio', 'diagnostico', 'servicos', 'solucoes-profissionais', 'portfolio', 'beneficios', 'depoimentos', 'contato'];
+      const sections = ['inicio', 'diagnostico', 'servicos', 'solucoes-profissionais', 'exemplos', 'beneficios', 'depoimentos', 'contato'];
       const position = window.scrollY + 180;
       for (const section of sections) {
         const element = document.getElementById(section);
@@ -47,7 +47,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
     { name: 'Serviços', href: '#servicos', id: 'servicos' },
     { name: 'Diagnóstico', href: '#diagnostico', id: 'diagnostico' },
     { name: 'Soluções', href: '#solucoes-profissionais', id: 'solucoes-profissionais' },
-    { name: 'Portfólio', href: '#portfolio', id: 'portfolio' },
+    { name: 'Exemplos', href: '#exemplos', id: 'exemplos' },
     { name: 'Diferenciais', href: '#beneficios', id: 'beneficios' },
     { name: 'Processo', href: '#depoimentos', id: 'depoimentos' },
     { name: 'Contato', href: '#contato', id: 'contato' },
