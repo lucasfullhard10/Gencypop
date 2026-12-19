@@ -17,6 +17,7 @@ import { ServiceCard } from './components/ServiceCard';
 import { BenefitItem } from './components/BenefitItem';
 import { QuoteModal } from './components/QuoteModal';
 import { AnimatedBackground } from './components/AnimatedBackground';
+import { ScrollColorFlow } from './components/ScrollColorFlow';
 import { SolutionsSection } from './components/SolutionsSection';
 import { DiagnosticQuiz } from './components/DiagnosticQuiz';
 import { ProjectShowcase } from './components/ProjectShowcase';
@@ -75,6 +76,7 @@ export default function App() {
       
       {/* Dynamic Animated Particle Fields & Color Bloom Background */}
       <AnimatedBackground />
+      <ScrollColorFlow />
 
       {/* 2. Top Header Navigation */}
       <Navbar onOpenQuote={handleOpenQuoteGeneral} />
