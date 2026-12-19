@@ -85,7 +85,7 @@ export default function App() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             
             {/* Hero Text Frame */}
-            <div className="lg:col-span-7 flex flex-col items-start text-left">
+            <div className="lg:col-span-6 flex flex-col items-start text-left">
               {/* Floating intro badge */}
               <motion.div
                 initial={{ opacity: 0, y: -15 }}
@@ -173,12 +173,12 @@ export default function App() {
             </div>
 
             {/* Visual representation of the agency's development process */}
-            <div className="relative lg:col-span-5">
+            <div className="relative lg:col-span-6">
               <motion.div
                 initial={{ opacity: 0, scale: 0.9, rotate: 1 }}
                 animate={{ opacity: 1, scale: 1, rotate: 0 }}
                 transition={{ duration: 0.7 }}
-                className="glow-card relative mx-auto w-full max-w-[560px] overflow-hidden rounded-3xl border border-white/10 bg-[#07090d] p-2 shadow-2xl"
+                className="glow-card relative mx-auto w-full overflow-hidden rounded-3xl border border-white/10 bg-[#07090d] p-2 shadow-2xl"
               >
                 <div aria-hidden="true" className="flex h-9 items-center justify-between px-3 select-none">
                   <div className="flex items-center gap-1.5">
