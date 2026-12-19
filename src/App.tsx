@@ -108,9 +108,9 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6"
               >
-                Tecnologia que transforma{' '}
+                Agência de web design e criação de sites{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-pop-blue via-pop-green to-pop-orange drop-shadow-sm">
-                  ideias em soluções para sua empresa
+                  em Goiânia e Goiás — sites, sistemas e lojas virtuais
                 </span>
               </motion.h1>
 
@@ -121,7 +121,7 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="text-base sm:text-lg md:text-xl text-gray-300 font-medium leading-relaxed max-w-2xl mb-8"
               >
-                Criamos experiências digitais, lojas virtuais e sistemas sob medida para organizar processos, fortalecer sua marca e abrir novos caminhos para o seu negócio.
+                A Gencypop desenvolve sites profissionais, landing pages, lojas virtuais e sistemas personalizados para empresas de Goiânia, Goiás e todo o Brasil. Design moderno, experiência mobile e soluções digitais sob medida.
               </motion.p>
 
               {/* Dual CTA Buttons */}
@@ -449,6 +449,20 @@ export default function App() {
                 <li>
                   <a href="#depoimentos" className="text-gray-400 hover:text-white transition-colors">Nosso processo</a>
                 </li>
+              </ul>
+            </div>
+
+            {/* Links SEO de serviços */}
+            <div>
+              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-[#00befc] mb-4">Serviços por busca</h6>
+              <ul className="space-y-3 font-medium text-xs text-gray-400">
+                <li><a href="/agencia-digital-goias/" className="hover:text-white">Agência Digital em Goiás</a></li>
+                <li><a href="/criacao-de-sites-goiania/" className="hover:text-white">Criação de Sites em Goiânia</a></li>
+                <li><a href="/sites-profissionais-para-empresas/" className="hover:text-white">Sites para Empresas</a></li>
+                <li><a href="/desenvolvimento-de-sistemas-personalizados/" className="hover:text-white">Sistemas Personalizados</a></li>
+                <li><a href="/desenvolvimento-de-loja-virtual/" className="hover:text-white">Loja Virtual e E-commerce</a></li>
+                <li><a href="/criacao-de-landing-pages/" className="hover:text-white">Landing Pages</a></li>
+                <li><a href="/automacao-digital-para-empresas/" className="hover:text-white">Automação Digital</a></li>
               </ul>
             </div>
 
