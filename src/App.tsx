@@ -190,13 +190,15 @@ export default function App() {
                 </div>
 
                 <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/8">
-                  <img
-                    src="/images/agency/gencypop-development-process.jpg"
-                    alt="Processo de desenvolvimento da GencyPop, do wireframe e código até a interface e publicação do produto digital."
-                    width={1280}
-                    height={720}
-                    fetchPriority="high"
-                    decoding="sync"
+                  <video
+                    src="https://d8j0ntlcm91z4.cloudfront.net/user_3NglOo1CncW6GNpTPVuW6SB7NFx/hf_20261219_103944_4f711127-313c-4e89-99b0-6324c72529f7.mp4"
+                    aria-label="Animação cinematográfica da Gencypop: arquitetura digital futurista, partículas de dados e luzes violetas e azuis."
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    preload="metadata"
+                    poster="/images/agency/gencypop-development-process.jpg"
                     className="h-full w-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#05070a]/90 via-transparent to-transparent" />
