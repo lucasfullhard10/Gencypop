@@ -20,6 +20,28 @@ export function ProjectShowcase({ onRequestProject }: ShowcaseProps) {
   return <section id="exemplos" className="relative border-t border-white/10 bg-[#0c0f13] py-20 md:py-24">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="mb-12 max-w-3xl"><span className="text-xs font-bold uppercase tracking-[.16em] text-[#79a9d2]">Ideias que ganham forma</span><h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">Veja o que podemos criar para o seu negócio.</h2><p className="mt-4 max-w-2xl text-sm leading-relaxed text-gray-400 sm:text-base">Exemplos visuais de interfaces e soluções digitais. Cada projeto é desenvolvido com identidade própria, de acordo com sua empresa e seus objetivos.</p></div>
+      <article className="mb-8 overflow-hidden rounded-3xl border border-[#d8b36a]/25 bg-[#080706] shadow-[0_20px_80px_rgba(0,0,0,.25)]">
+        <div className="grid items-stretch lg:grid-cols-2">
+          <a href="/demonstracoes/elysee.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração interativa Élysée" className="group relative block min-h-[280px] overflow-hidden sm:min-h-[360px]">
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_40%,rgba(216,179,106,.42),transparent_30%),linear-gradient(135deg,#21170e,#080706_70%)] transition-transform duration-700 group-hover:scale-105"/>
+            <div className="absolute inset-[12%] rotate-[-8deg] rounded-[50%] border border-[#d8b36a]/40"/>
+            <div className="absolute inset-[22%] rotate-[15deg] rounded-[50%] border border-[#d8b36a]/30"/>
+            <div className="absolute inset-0 flex flex-col justify-between p-6 sm:p-9">
+              <span className="text-[10px] tracking-[.25em] text-[#d8b36a]">DEMO INTERATIVA • MOBILE FRIENDLY</span>
+              <div><span className="text-[10px] uppercase tracking-[.25em] text-[#c6beb2]">Uma marca. Quatro atmosferas.</span><h3 className="mt-3 font-serif text-4xl text-[#f4ede2] sm:text-6xl">Élysée</h3><p className="mt-2 text-xs tracking-[.12em] text-[#d8b36a]">ROLE • EXPLORE • SINTA</p></div>
+            </div>
+            <span className="absolute bottom-5 right-5 rounded-full border border-[#d8b36a]/50 bg-black/40 px-4 py-2 text-[10px] font-semibold tracking-wider text-[#d8b36a]">TOQUE PARA EXPLORAR ↗</span>
+          </a>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <span className="text-xs font-bold uppercase tracking-[.16em] text-[#d8b36a]">Experiência digital cinematográfica</span>
+            <h3 className="mt-4 text-2xl font-bold text-white sm:text-3xl">Mais do que um site.<br/>Uma jornada de marca.</h3>
+            <p className="mt-4 text-sm leading-relaxed text-gray-300">Explore uma demonstração conceitual de página imersiva: cenários que mudam ao rolar a tela, narrativa visual, movimento suave e navegação pensada também para celular. Experimente deslizar o dedo e percorrer as quatro atmosferas.</p>
+            <div className="mt-5 flex flex-wrap gap-2 text-[10px] font-semibold text-[#d7c6a5]"><span className="rounded-full border border-white/10 px-3 py-2">Scroll interativo</span><span className="rounded-full border border-white/10 px-3 py-2">Visual responsivo</span><span className="rounded-full border border-white/10 px-3 py-2">Storytelling digital</span></div>
+            <a href="/demonstracoes/elysee.html" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex w-fit items-center gap-2 rounded-lg bg-[#d8b36a] px-5 py-3 text-xs font-extrabold text-[#17110a] transition hover:bg-[#ead09a]">Abrir experiência completa <ArrowUpRight size={14}/></a>
+            <p className="mt-3 text-[10px] text-gray-500">Projeto demonstrativo de marca fictícia • conceito desenvolvido pela Gencypop</p>
+          </div>
+        </div>
+      </article>
       <div className="grid gap-6 sm:grid-cols-2">
         {samples.map((sample) => <article key={sample.id} className="overflow-hidden rounded-2xl border border-white/10 bg-[#11151a] transition-colors hover:border-white/20">
           <div className="relative h-56 overflow-hidden border-b border-black/10 sm:h-64"><div className="absolute inset-0 p-3 sm:p-5"><div className="h-full overflow-hidden rounded-lg border border-black/10 shadow-lg"><Preview kind={sample.kind}/></div></div><span className="absolute bottom-3 left-4 rounded bg-white/90 px-2.5 py-1 text-[9px] font-bold uppercase tracking-wide text-[#27313a]">{sample.label}</span></div>
