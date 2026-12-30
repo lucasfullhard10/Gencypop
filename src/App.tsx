@@ -97,7 +97,7 @@ export default function App() {
               >
                 <Sparkles size={14} className="text-[#00befc] animate-spin-pulse" />
                 <span className="text-[11px] font-bold text-gray-200 tracking-widest uppercase">
-                  ESTRATÉGIA • DESIGN • TECNOLOGIA
+                  SOLUÇÕES DIGITAIS SOB MEDIDA
                 </span>
               </motion.div>
 
@@ -108,9 +108,9 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6"
               >
-                Agência de web design e criação de sites{' '}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-pop-blue via-pop-green to-pop-orange drop-shadow-sm">
-                  em Goiânia e Goiás — sites, sistemas e lojas virtuais
+                Sites, lojas virtuais e sistemas{' '}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-pop-blue to-pop-green drop-shadow-sm">
+                  feitos para o seu negócio crescer
                 </span>
               </motion.h1>
 
@@ -121,7 +121,7 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="text-base sm:text-lg md:text-xl text-gray-300 font-medium leading-relaxed max-w-2xl mb-8"
               >
-                A Gencypop desenvolve sites profissionais, landing pages, lojas virtuais e sistemas personalizados para empresas de Goiânia, Goiás e todo o Brasil. Design moderno, experiência mobile e soluções digitais sob medida.
+                A Gencypop cria sites profissionais, lojas virtuais, landing pages e sistemas personalizados. Projetos sob medida para empresas de Goiânia, Goiás e todo o Brasil, com navegação simples, experiência mobile e foco em facilitar o contato com seus clientes.
               </motion.p>
 
               {/* Dual CTA Buttons */}
@@ -221,9 +221,6 @@ export default function App() {
         </div>
       </header>
 
-      {/* Vitrine visual de soluções demonstrativas */}
-      <ProjectShowcase onRequestProject={handleOpenSolutionQuote} />
-
       {/* 4. SEÇÃO DE SERVIÇOS (SERVICES SECTION) */}
       <section id="servicos" className="py-24 relative border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -237,7 +234,7 @@ export default function App() {
               Tecnologia pensada para a realidade do seu negócio
             </h2>
             <p className="text-base md:text-lg text-gray-400 leading-relaxed">
-              Do primeiro planejamento à publicação: soluções digitais funcionais, bem construídas e preparadas para acompanhar a evolução da sua empresa.
+              Escolha o que seu negócio precisa hoje. A gente entende seu objetivo e desenvolve uma solução clara, profissional e preparada para crescer com você.
             </p>
           </div>
 
@@ -268,6 +265,9 @@ export default function App() {
 
         </div>
       </section>
+
+      {/* Exemplos visuais após apresentação dos serviços */}
+      <ProjectShowcase onRequestProject={handleOpenSolutionQuote} />
 
       {/* Diagnóstico interativo — quiz de captação de leads */}
       <section id="diagnostico" className="relative border-y border-white/10 bg-[#080d14] py-20 md:py-24">
