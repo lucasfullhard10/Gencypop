@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, CheckCircle2, Gauge, Lightbulb, MessageCircle, Sparkles } from 'lucide-react';
 
 type Answer = { label: string; value: string };
@@ -67,7 +67,7 @@ const questions: Question[] = [
       { label: 'Um site institucional ou profissional', value: 'site' },
       { label: 'Uma loja virtual para vender online', value: 'loja' },
       { label: 'Um sistema personalizado para minha empresa', value: 'sistema' },
-      { label: 'Um aplicativo ou plataforma digital', value: 'app' },
+      { label: 'Um aplicativo ou plataforma digital', value: 'app' },\n      { label: 'Automatizar processos', value: 'automacao' },
       { label: 'Ainda não sei — quero receber uma orientação', value: 'orientacao' },
     ],
   },
@@ -90,15 +90,15 @@ const recommendationFor = (answers: string[]) => {
   if (desired === 'site' || website === 'nao' || website === 'desatualizado' || challenge === 'presenca') recommendations.push('Site profissional ou institucional moderno');
   if (desired === 'sistema' || operation === 'manual' || operation === 'separado' || operation === 'limitado' || challenge === 'organizacao') recommendations.push('Sistema personalizado para gestão, estoque, vendas ou processos');
   if (desired === 'app' || challenge === 'projeto' || segment === 'ideia') recommendations.push('Plataforma web ou aplicativo sob medida para sua ideia');
-  if (challenge === 'automacao') recommendations.push('Automação de tarefas e integração de ferramentas');
+  if (challenge === 'automacao' || desired === 'automacao') recommendations.push('Automação de tarefas e integração de ferramentas');
   if (challenge === 'vendas') recommendations.push('Estratégia digital com site, landing page ou e-commerce');
   if (recommendations.length === 0 || desired === 'orientacao') recommendations.push('Consultoria inicial para definir a solução digital mais adequada');
   return [...new Set(recommendations)];
 };
 
-export function DiagnosticQuiz() {
+export function DiagnosticQuiz({ initialInterest = '' }: { initialInterest?: string }) {
   const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState<string[]>(Array(questions.length).fill(''));
+  const [answers, setAnswers] = useState<string[]>(Array(questions.length).fill(''));\n  useEffect(() => {\n    if (initialInterest) setAnswers((current) => current.map((answer, index) => index === 5 ? initialInterest : answer));\n  }, [initialInterest]);
   const [result, setResult] = useState(false);
   const progress = Math.round(((step + (result ? 1 : 0)) / questions.length) * 100);
   const recommendations = useMemo(() => recommendationFor(answers), [answers]);
