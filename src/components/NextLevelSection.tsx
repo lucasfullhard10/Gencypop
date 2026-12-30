@@ -32,7 +32,7 @@ const segments = [
   },
   {
     id: 'servicos', label: 'Prestadores de serviços', icon: BriefcaseBusiness,
-    eyebrow: 'Site profissional + contatos', image: 'https://images.unsplash.com/photo-1460925895917-af 或?auto=format&fit=crop&w=1400&q=85',
+    eyebrow: 'Site profissional + contatos', image: 'https://images.unsplash.com/photo-1460925895917-af?auto=format&fit=crop&w=1400&q=85',
     title: 'Apresente seu trabalho com confiança.',
     description: 'Um site profissional para explicar seus serviços, mostrar diferenciais e facilitar o contato de novos clientes.',
     features: ['Apresentação profissional', 'Serviços e diferenciais', 'Contato direto'],
@@ -96,9 +96,7 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
                     <span className="text-[10px] font-extrabold uppercase tracking-[.2em]" style={{ color: active.accent === '#28734c' ? '#9de0b6' : '#9bd9f4' }}>{active.preview}</span>
                     <h3 className="mt-3 whitespace-pre-line text-2xl font-extrabold leading-tight sm:text-3xl">{active.previewTitle}</h3>
                     <p className="mt-3 text-xs text-[#c5d4e2]">{active.previewDetail}</p>
-                    <div className="mt-7 grid grid-cols-3 gap-2">
-                      {[0,1,2].map((n) => <div key={n} className="rounded-lg border border-white/10 bg-white/[0.08] p-2 sm:p-3"><div className="h-1.5 rounded-full bg-white/25" /><div className="mt-2 h-8 rounded-md sm:h-12" style={{ background: active.accent + (n === 1 ? '50' : '30') }} /><div className="mt-2 h-1.5 w-2/3 rounded-full bg-white/20" /></div>)}
-                    </div>
+                    
                     <p className="mt-4 text-[9px] text-[#aebfd0]">Visual ilustrativo • Projeto demonstrativo, não é um cliente real</p>
                   </div></div>
                 </div>
