@@ -6,7 +6,9 @@ import {
   Phone,
   Sparkles,
   ArrowUpRight,
-  Mail
+  Mail,
+  MessageCircle,
+  Tag
 } from 'lucide-react';
 
 import { SERVICES, BENEFITS } from './data';
@@ -64,10 +66,20 @@ export default function App() {
   };
 
   const speakOnWhatsAppGeneral = () => {
-    const rawMsg = 'Olá! Acessei o site da Gency Pop e gostaria de solicitar um orçamento para alavancar meu negócio no digital.';
+    const rawMsg = 'Olá! Acessei o site da Gencypop e quero conhecer a oferta de boas-vindas. CUPOM GENCYPOP30 — gostaria de consultar as condições do desconto de 30% na criação do meu projeto.';
     const url = `https://api.whatsapp.com/send?phone=5562999977530&text=${encodeURIComponent(rawMsg)}`;
     window.open(url, '_blank', 'noopener,noreferrer');
   };
+
+  const [offerSeconds, setOfferSeconds] = useState(900);
+  useEffect(() => {
+    const key = 'gencypop-welcome-offer-start';
+    let start = Number(localStorage.getItem(key));
+    if (!start || Date.now() - start > 24 * 60 * 60 * 1000) { start = Date.now(); localStorage.setItem(key, String(start)); }
+    const update = () => setOfferSeconds(Math.max(0, 900 - Math.floor((Date.now() - start) / 1000)));
+    update(); const timer = window.setInterval(update, 1000); return () => window.clearInterval(timer);
+  }, []);
+  const timerText = offerSeconds > 0 ? `${String(Math.floor(offerSeconds / 60)).padStart(2, '0')}:${String(offerSeconds % 60).padStart(2, '0')}` : 'Consulte a disponibilidade';
 
   return (
     <div className="min-h-screen bg-[#F5F7FA] text-[#15263B] relative overflow-hidden font-sans">
@@ -118,6 +130,13 @@ export default function App() {
               >
                 Desenvolvemos sites, lojas virtuais e sistemas personalizados para apresentar sua empresa, facilitar vendas e organizar processos. Cada projeto começa com o entendimento da sua necessidade e uma proposta clara de escopo, prazo e investimento.
               </motion.p>
+
+              {/* Oferta de boas-vindas */}
+              <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-[#28734c]/20 bg-[#eaf4ee] px-4 py-3 text-[#205d3d] shadow-sm">
+                <Tag size={18} />
+                <div><p className="text-sm font-extrabold">Oferta de boas-vindas: 30% OFF</p><p className="text-xs">Use o cupom GENCYPOP30 ao chamar no WhatsApp.</p></div>
+                <span className="ml-auto rounded-lg bg-[#205d3d] px-3 py-1.5 text-xs font-black text-white">{timerText}</span>
+              </div>
 
               {/* Dual CTA Buttons */}
               <motion.div
@@ -515,6 +534,7 @@ export default function App() {
         selectedService={selectedService}
       />
 
+      <a href={`https://api.whatsapp.com/send?phone=5562999977530&text=${encodeURIComponent('Olá! Quero consultar a oferta de 30% de desconto. CUPOM GENCYPOP30')}`} target="_blank" rel="noopener noreferrer" className="fixed bottom-4 right-4 z-50 flex items-center gap-3 rounded-full bg-[#1f9d55] px-5 py-3.5 text-white shadow-[0_8px_30px_rgba(31,157,85,.35)] transition hover:-translate-y-1 hover:bg-[#187c43] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1f9d55]/30"><MessageCircle size={22}/><span className="text-left"><span className="block text-sm font-extrabold">Ganhe 30% OFF</span><span className="block text-[10px] font-semibold">Chame no WhatsApp • GENCYPOP30</span></span></a>
     </div>
   );
 }
