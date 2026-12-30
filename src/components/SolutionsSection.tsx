@@ -49,8 +49,8 @@ const PACKAGES: SolutionPackage[] = [
     name: 'Plano Landing Page',
     price: 'R$ 497',
     medal: '🥉',
-    medalColor: 'text-[#cd7f32]',
-    cardStyle: 'border-white/5 hover:border-[#cd7f32]/40 hover:shadow-[0_0_30px_rgba(205,127,50,0.12)] bg-[#0f1319]/40',
+    medalColor: 'text-[#986b18]',
+    cardStyle: 'border-[#dce4ec] hover:border-[#cd7f32]/40 hover:shadow-[0_0_30px_rgba(205,127,50,0.12)] bg-white',
     description: 'Ideal para empresas e profissionais que desejam divulgar seus serviços e captar clientes.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Landing Page de R$ 497. Meu objetivo é...',
     benefits: [
@@ -68,7 +68,7 @@ const PACKAGES: SolutionPackage[] = [
     name: 'Plano Site One Page Premium',
     price: 'R$ 697',
     medal: '🥈',
-    medalColor: 'text-slate-300',
+    medalColor: 'text-[#68798b]',
     cardStyle: 'border-white/5 hover:border-slate-400/30 hover:shadow-[0_0_30px_rgba(148,163,184,0.12)] bg-[#0f1319]/40',
     description: 'Ideal para negócios locais e prestadores de serviços que buscam uma página única moderna de altíssima conversão.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site One Page Premium de R$ 697. Meu objetivo é...',
@@ -87,7 +87,7 @@ const PACKAGES: SolutionPackage[] = [
     name: 'Plano Site Institucional',
     price: 'R$ 997',
     medal: '🥇',
-    medalColor: 'text-amber-400',
+    medalColor: 'text-[#986b18]',
     cardStyle: 'border-white/5 hover:border-amber-400/30 hover:shadow-[0_0_30px_rgba(251,191,36,0.12)] bg-[#0f1319]/40',
     description: 'Ideal para empresas consolidadas que precisam de uma estrutura completa com múltiplas seções para transmitir autoridade.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Institucional de R$ 997. Meu objetivo é...',
@@ -107,11 +107,11 @@ const PACKAGES: SolutionPackage[] = [
     name: 'Plano Site Profissional',
     price: 'R$ 1.297',
     medal: '⭐',
-    medalColor: 'text-[#00befc]',
+    medalColor: 'text-[#1687B8]',
     isPopular: true,
     badge: 'DESTAQUE',
-    badgeStyle: 'from-[#00befc] to-blue-600 text-white shadow-[0_0_15px_rgba(0,190,252,0.4)] animate-pulse',
-    cardStyle: 'border-[#00befc]/50 bg-[#0c1622]/90 shadow-[0_0_40px_rgba(0,190,252,0.18)] hover:border-[#00befc] scale-[1.02] lg:scale-[1.04] z-10 ring-2 ring-[#00befc]/20',
+    badgeStyle: 'from-[#1687B8] to-[#126b91] text-[#15263B] shadow-[0_0_15px_rgba(0,190,252,0.4)] ',
+    cardStyle: 'border-[#1687B8]/45 bg-white shadow-[0_12px_35px_rgba(21,38,59,.08)] hover:border-[#00befc] scale-[1.02] lg:scale-[1.04] z-10 ring-1 ring-[#1687B8]/15',
     description: 'Uma opção completa para negócios que buscam fortalecer posicionamento, conversão e credibilidade.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Profissional de R$ 1.297 (Mais Vendido). Meu objetivo é...',
     benefits: [
@@ -130,7 +130,7 @@ const PACKAGES: SolutionPackage[] = [
     name: 'Plano Loja Virtual',
     price: 'R$ 2.497',
     medal: '🛍️',
-    medalColor: 'text-pink-400',
+    medalColor: 'text-[#8c536f]',
     cardStyle: 'border-white/5 hover:border-pink-400/30 hover:shadow-[0_0_30px_rgba(244,114,182,0.12)] bg-[#0f1319]/40',
     description: 'Ideal para varejistas e lojistas que querem vender online de forma profissional com catálogo integrado e alta segurança.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Loja Virtual de R$ 2.497. Meu objetivo é...',
@@ -150,7 +150,7 @@ const PACKAGES: SolutionPackage[] = [
     name: 'Sistema Web Personalizado',
     price: 'A partir de R$ 3.500',
     medal: '💻',
-    medalColor: 'text-emerald-400',
+    medalColor: 'text-[#28734c]',
     cardStyle: 'border-white/5 hover:border-emerald-400/30 hover:shadow-[0_0_30px_rgba(52,211,153,0.12)] bg-[#0f1319]/40',
     description: 'Desenvolvimento sob demanda de plataformas complexas, SaaS, dashboards e sistemas internos. O valor varia conforme a complexidade do projeto.',
     goalPlaceholder: 'Olá! Gostaria de falar sobre o Sistema Web Personalizado (A partir de R$ 3.500). Meu projeto envolve...',
@@ -170,19 +170,19 @@ const PACKAGES: SolutionPackage[] = [
 const renderBenefitIcon = (iconType: string) => {
   switch (iconType) {
     case 'responsive':
-      return <Smartphone size={16} className="text-[#00befc] flex-shrink-0 mt-0.5 stroke-[2.2]" />;
+      return <Smartphone size={16} className="text-[#1687B8] flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     case 'seo':
       return <Search size={16} className="text-indigo-400 flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     case 'whatsapp':
-      return <MessageSquare size={16} className="text-[#59d533] flex-shrink-0 mt-0.5 stroke-[2.2]" />;
+      return <MessageSquare size={16} className="text-[#28734c] flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     case 'design':
       return <Palette size={16} className="text-pink-400 flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     case 'performance':
-      return <Zap size={16} className="text-yellow-400 flex-shrink-0 mt-0.5 stroke-[2.2] animate-pulse" />;
+      return <Zap size={16} className="text-[#986b18] flex-shrink-0 mt-0.5 stroke-[2.2] animate-pulse" />;
     case 'security':
-      return <Lock size={16} className="text-red-400 flex-shrink-0 mt-0.5 stroke-[2.2]" />;
+      return <Lock size={16} className="text-[#a33a46] flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     case 'support':
-      return <Headphones size={16} className="text-purple-400 flex-shrink-0 mt-0.5 stroke-[2.2]" />;
+      return <Headphones size={16} className="text-[#72528c] flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     case 'dashboard':
       return <LayoutDashboard size={16} className="text-amber-400 flex-shrink-0 mt-0.5 stroke-[2.2]" />;
     default:
@@ -195,7 +195,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
   speakOnWhatsApp
 }) => {
   return (
-    <section id="solucoes-profissionais" className="py-24 relative border-t border-white/5 bg-[#07090d]/80">
+    <section id="solucoes-profissionais" className="py-24 relative border-t border-white/5 bg-[#f5f7fa]">
       {/* Decorative Blur Ambiance Lights */}
       <div className="absolute top-[10%] right-[10%] w-[45vw] h-[45vw] rounded-full bg-gradient-to-tr from-pop-blue/10 via-transparent to-transparent blur-[140px] pointer-events-none" />
       <div className="absolute bottom-[20%] left-[5%] w-[45vw] h-[45vw] rounded-full bg-gradient-to-tr from-[#59d533]/8 via-transparent to-transparent blur-[130px] pointer-events-none" />
@@ -211,13 +211,13 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
             viewport={{ once: true }}
             className="inline-flex items-center gap-1.5 px-4.5 py-1.5 rounded-full bg-[#00befc]/8 border border-[#00befc]/15 text-[#00befc] text-xs font-bold tracking-widest uppercase mb-4"
           >
-            <Rocket size={13} className="animate-bounce" />
-            NOSSOS PLANOS ATIVOS
+            <Rocket size={13} className="" />
+            SOLUÇÕES E INVESTIMENTO
           </motion.div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-4">
-            🚀 Soluções Digitais Para Impulsionar Sua Empresa
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#15263B] mb-4">
+            Soluções digitais para apoiar o crescimento da sua empresa
           </h2>
-          <p className="text-base sm:text-lg text-gray-400">
+          <p className="text-base sm:text-lg text-[#536579]">
             Ajudamos empresas a conquistar mais visibilidade, credibilidade e clientes através da internet.
           </p>
         </div>
@@ -367,7 +367,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
 
           <button
             onClick={speakOnWhatsApp}
-            className="flex items-center gap-2.5 mx-auto bg-[#59d533] hover:bg-[#49bf26] text-white font-extrabold py-4 px-10 rounded-2xl duration-200 transition-all text-sm tracking-wide shadow-[0_4px_25px_rgba(89,213,51,0.3)] hover:shadow-[0_4px_35px_rgba(89,213,51,0.5)] hover:-translate-y-0.5 cursor-pointer"
+            className="flex items-center gap-2.5 mx-auto bg-[#28734c] hover:bg-[#21613f] text-white font-extrabold py-4 px-10 rounded-2xl duration-200 transition-all text-sm tracking-wide shadow-[0_4px_25px_rgba(89,213,51,0.3)] hover:shadow-[0_4px_35px_rgba(89,213,51,0.5)] hover:-translate-y-0.5 cursor-pointer"
           >
             <Rocket size={16} />
             🚀 Falar com um Especialista
