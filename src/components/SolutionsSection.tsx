@@ -118,10 +118,10 @@ const PACKAGES: SolutionPackage[] = [
       { text: 'Design Premium Ultra Exclusivo', iconType: 'design' },
       { text: 'Site 100% Responsivo Premium', iconType: 'responsive' },
       { text: 'Integração WhatsApp & Redes', iconType: 'whatsapp' },
-      { text: 'SEO Avançado (Apareça no Google)', iconType: 'seo' },
-      { text: 'Alta Performance Ultra Rápida', iconType: 'performance' },
-      { text: 'Segurança Máxima Ativa', iconType: 'security' },
-      { text: 'Suporte VIP Exclusivo 60 dias', iconType: 'support' },
+      { text: 'SEO estruturado para facilitar a indexação', iconType: 'seo' },
+      { text: 'Otimização de desempenho', iconType: 'performance' },
+      { text: 'Boas práticas de segurança', iconType: 'security' },
+      { text: 'Suporte inicial conforme escopo', iconType: 'support' },
       { text: 'Painel Administrativo Intuitivo', iconType: 'dashboard' }
     ]
   },
@@ -159,8 +159,8 @@ const PACKAGES: SolutionPackage[] = [
       { text: 'Responsivo de alta complexidade', iconType: 'responsive' },
       { text: 'Integração de APIs de Terceiros', iconType: 'whatsapp' },
       { text: 'SEO Estrutural e Arquitetura', iconType: 'seo' },
-      { text: 'Alta Performance e Escalável', iconType: 'performance' },
-      { text: 'Segurança Blindada Completa', iconType: 'security' },
+      { text: 'Estrutura pensada para evolução', iconType: 'performance' },
+      { text: 'Boas práticas de segurança', iconType: 'security' },
       { text: 'Suporte contínuo sob medida', iconType: 'support' },
       { text: 'Painel Administrativo Robusto', iconType: 'dashboard' }
     ]
@@ -209,7 +209,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="inline-flex items-center gap-1.5 px-4.5 py-1.5 rounded-full bg-[#00befc]/8 border border-[#00befc]/15 text-[#00befc] text-xs font-bold tracking-widest uppercase mb-4"
+            className="inline-flex items-center gap-1.5 px-4.5 py-1.5 rounded-full bg-[#00befc]/8 border border-[#00befc]/15 text-[#8fd2f1] text-xs font-bold tracking-widest uppercase mb-4"
           >
             <Rocket size={13} className="" />
             SOLUÇÕES PARA SEU NEGÓCIO
@@ -316,13 +316,13 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
             <div className="lg:col-span-7">
               <span className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-pop-green bg-[#59d533]/8 px-3 py-1 rounded-full w-fit mb-4">
                 <ShieldCheck size={14} />
-                Garantia GencyPop
+                Compromisso Gencypop
               </span>
               <h3 className="text-2xl md:text-3xl font-extrabold text-white mb-4">
-                Segurança, Confiança e Entrega de Altíssimo Padrão
+                Clareza, cuidado e qualidade em cada etapa
               </h3>
               <p className="text-sm md:text-base text-[#e2eaf2] leading-relaxed">
-                Todos os nossos projetos são desenvolvidos com acompanhamento personalizado, revisão minuciosa, aprovação completa antes da publicação e suporte especializado inicial para garantir uma entrega profissional impecável.
+                Cada projeto tem acompanhamento alinhado ao escopo, revisão antes da publicação e aprovação do cliente. As etapas, prazos e suporte são definidos com transparência na proposta.
               </p>
             </div>
 
