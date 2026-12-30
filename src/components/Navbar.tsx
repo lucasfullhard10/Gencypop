@@ -67,13 +67,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
           {navLinks.map((link) => (
             <a key={link.id} href={link.href} className={`relative py-2 text-[12px] font-semibold tracking-wide transition-colors hover:text-[#15263B] ${activeSection === link.id ? 'text-[#1687B8]' : 'text-[#536579]'}`}>
               {link.name}
-              {activeSection === link.id && <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-gradient-to-r from-[#38bdf8] to-[#8bdc65]" />}
+              {activeSection === link.id && <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-[#1687B8]" />}
             </a>
           ))}
         </div>
 
         <div className="hidden xl:block">
-          <button onClick={onOpenQuote} className="inline-flex items-center gap-2 rounded-full border border-[#38bdf8]/30 bg-[#38bdf8] px-5 py-2.5 text-xs font-extrabold text-[#06111a] shadow-[0_8px_28px_rgba(56,189,248,.2)] transition-all hover:-translate-y-0.5 hover:bg-[#72d5ff]">
+          <button onClick={onOpenQuote} className="inline-flex items-center gap-2 rounded-full border border-[#38bdf8]/30 bg-[#15263B] px-5 py-2.5 text-xs font-extrabold text-white shadow-[0_6px_18px_rgba(21,38,59,.16)] transition-all hover:-translate-y-0.5 hover:bg-[#203a55]">
             Solicitar orçamento <ArrowUpRight size={15} />
           </button>
         </div>
@@ -91,7 +91,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
                 <span>{link.name}</span><span className="text-xs text-[#68798b]">0{index + 1}</span>
               </a>
             ))}
-            <button onClick={handleQuote} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#38bdf8] px-5 py-4 text-sm font-extrabold text-[#06111a]">
+            <button onClick={handleQuote} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#15263B] px-5 py-4 text-sm font-extrabold text-white">
               Solicitar orçamento <ArrowUpRight size={17} />
             </button>
             <p className="mt-4 text-center text-xs text-gray-500">Vamos conversar sobre o próximo passo do seu negócio.</p>
