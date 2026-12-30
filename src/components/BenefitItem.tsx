@@ -79,7 +79,7 @@ export const BenefitItem: React.FC<BenefitItemProps> = ({ benefit, index }) => {
         <h5 className="text-base font-bold text-[#15263B] mb-1 group-hover:text-[#15263B] transition-colors">
           {benefit.title}
         </h5>
-        <p className="text-sm text-[#536579] group-hover:text-[#34495e] leading-relaxed transition-colors">
+        <p className="text-sm text-[#405367] group-hover:text-[#26384a] leading-relaxed transition-colors">
           {benefit.description}
         </p>
       </div>
