@@ -20,6 +20,7 @@ import { QuoteModal } from './components/QuoteModal';
 import { SolutionsSection } from './components/SolutionsSection';
 import { DiagnosticQuiz } from './components/DiagnosticQuiz';
 import { ProjectShowcase } from './components/ProjectShowcase';
+import { SolutionToast } from './components/SolutionToast';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -592,6 +593,8 @@ export default function App() {
       )}
 
       {/* Render Quote Modal overlay element */}
+      <SolutionToast suppressed={welcomeOpen || modalOpen} onExplore={() => document.getElementById('servicos')?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
+
       <QuoteModal
         isOpen={modalOpen}
         onClose={() => setModalOpen(false)}
