@@ -582,12 +582,12 @@ export default function App() {
             initial={{ opacity: 0, y: 22, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.35 }}
-            className="relative w-full max-w-xl overflow-hidden rounded-3xl border border-[#dce4ec] bg-white p-6 shadow-[0_30px_100px_rgba(0,0,0,.4)] sm:p-9"
+            className="relative w-full max-w-lg max-h-[88vh] overflow-y-auto rounded-2xl border border-[#dce4ec] bg-white p-5 shadow-[0_30px_100px_rgba(0,0,0,.4)] sm:p-6"
           >
-            <button type="button" onClick={() => setWelcomeOpen(false)} aria-label="Fechar janela" className="absolute right-4 top-4 rounded-full px-3 py-2 text-xl text-[#536579] hover:bg-[#eef2f6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1687B8]">×</button>
+            <button type="button" onClick={() => setWelcomeOpen(false)} aria-label="Fechar janela" className="absolute right-3 top-3 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-[#cbd7e2] bg-white text-3xl font-bold leading-none text-[#15263B] shadow-md hover:bg-[#eef2f6] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1687B8]/40">×</button>
             <span className="inline-flex items-center gap-2 rounded-full bg-[#1687B8]/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-widest text-[#126b91]"><Sparkles size={13}/> Gencypop • Soluções digitais</span>
-            <h2 id="entry-cta-title" className="mt-5 text-3xl font-extrabold leading-tight text-[#15263B] sm:text-4xl">O que sua empresa precisa hoje?</h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#536579]">Escolha uma opção para personalizar seu diagnóstico. No final, você poderá enviar suas respostas para conversar com a Gencypop pelo WhatsApp.</p>
+            <h2 id="entry-cta-title" className="mt-4 pr-12 text-2xl font-extrabold leading-tight text-[#15263B] sm:text-3xl">O que sua empresa precisa hoje?</h2>
+            <p className="mt-2 text-sm leading-relaxed text-[#536579]">Escolha uma opção para personalizar seu diagnóstico. No final, você poderá enviar suas respostas para conversar com a Gencypop pelo WhatsApp.</p>
             <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
               {[{label:'Um site profissional',value:'site'},{label:'Uma loja virtual',value:'loja'},{label:'Um sistema para minha empresa',value:'sistema'},{label:'Automatizar processos',value:'automacao'},{label:'Tenho uma ideia, preciso de orientação',value:'orientacao'}].map((item) => (
                 <button type="button" key={item.value} aria-pressed={welcomeNeed === item.value} onClick={() => setWelcomeNeed(item.value)} className={"rounded-xl border px-4 py-3 text-left text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1687B8] " + (welcomeNeed === item.value ? "border-[#1687B8] bg-[#1687B8]/10 text-[#126b91]" : "border-[#dce4ec] bg-[#f8fafc] text-[#263b50] hover:border-[#1687B8]/50")}>{item.label}</button>
