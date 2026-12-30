@@ -16,8 +16,6 @@ import { Navbar } from './components/Navbar';
 import { ServiceCard } from './components/ServiceCard';
 import { BenefitItem } from './components/BenefitItem';
 import { QuoteModal } from './components/QuoteModal';
-import { AnimatedBackground } from './components/AnimatedBackground';
-import { ScrollColorFlow } from './components/ScrollColorFlow';
 import { SolutionsSection } from './components/SolutionsSection';
 import { DiagnosticQuiz } from './components/DiagnosticQuiz';
 import { ProjectShowcase } from './components/ProjectShowcase';
@@ -74,9 +72,6 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#F5F7FA] text-[#15263B] relative overflow-hidden font-sans">
       
-      {/* Dynamic Animated Particle Fields & Color Bloom Background */}
-      <AnimatedBackground />
-      <ScrollColorFlow />
 
       {/* 2. Top Header Navigation */}
       <Navbar onOpenQuote={handleOpenQuoteGeneral} />
@@ -93,9 +88,9 @@ export default function App() {
                 initial={{ opacity: 0, y: -15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#dce4ec] hover:border-[#1687B8]/30 transition-all duration-300 backdrop-blur-md mb-6 hover:shadow-[0_0_15px_rgba(255,255,255,0.05)] cursor-pointer select-none"
+                className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#dce4ec] hover:border-[#1687B8]/30 transition-all duration-300 backdrop-blur-md mb-6 hover:shadow-sm cursor-pointer select-none"
               >
-                <Sparkles size={14} className="text-[#00befc] animate-spin-pulse" />
+                <Sparkles size={14} className="text-[#1687B8]" />
                 <span className="text-[11px] font-bold text-[#34495e] tracking-widest uppercase">
                   SOLUÇÕES DIGITAIS SOB MEDIDA
                 </span>
@@ -384,7 +379,7 @@ export default function App() {
             <button
               id="final-cta-btn"
               onClick={speakOnWhatsAppGeneral}
-              className="flex items-center gap-2 bg-[#59d533] hover:bg-[#49bf26] text-white font-extrabold py-4 px-10 rounded-2xl duration-200 transition-all text-sm tracking-wide shadow-[0_4px_25px_rgba(89,213,51,0.3)] hover:shadow-[0_4px_35px_rgba(89,213,51,0.5)] hover:-translate-y-0.5 cursor-pointer"
+              className="flex items-center gap-2 bg-[#28734c] hover:bg-[#205d3d] text-white font-extrabold py-4 px-10 rounded-2xl duration-200 transition-all text-sm tracking-wide shadow-[0_4px_20px_rgba(21,38,59,0.22)] hover:-translate-y-0.5 cursor-pointer"
             >
               <Phone size={15} className="fill-current" />
               Falar no WhatsApp
@@ -398,7 +393,7 @@ export default function App() {
       <footer id="contato" className="bg-[#05070a] pt-16 pb-12 border-t border-[#dce4ec] relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-8 mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 mb-12">
             
             {/* Logo and brief company summary */}
             <div className="col-span-1 md:col-span-1">
@@ -415,7 +410,7 @@ export default function App() {
 
             {/* Quick Links Column */}
             <div>
-              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-[#00befc] mb-4">
+              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-[#7fc4e3] mb-4">
                 Links Rápidos
               </h6>
               <ul className="space-y-3 font-medium text-xs">
@@ -453,7 +448,7 @@ export default function App() {
 
             {/* Solutions list columns */}
             <div>
-              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-pop-green mb-4">
+              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-[#8bdc65] mb-4">
                 Nossas Soluções
               </h6>
               <ul className="space-y-3 font-medium text-xs text-gray-400">
@@ -467,7 +462,7 @@ export default function App() {
 
             {/* Contact details */}
             <div className="flex flex-col items-start gap-3">
-              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-pop-orange mb-4">
+              <h6 className="text-[11px] font-extrabold uppercase tracking-widest text-[#f6b94b] mb-4">
                 Contato Comercial
               </h6>
               <a
