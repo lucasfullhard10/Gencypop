@@ -26,9 +26,9 @@ function Preview({ kind }: { kind: string }) {
 }
 
 export function ProjectShowcase({ onRequestProject }: ShowcaseProps) {
-  return <section id="exemplos" className="relative border-t border-white/10 bg-[#0c0f13] py-20 md:py-24">
+  return <section id="exemplos" className="relative border-t border-[#dce4ec] bg-[#f3f6fa] py-20 md:py-24">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div className="mb-12 max-w-3xl"><span className="text-xs font-bold uppercase tracking-[.16em] text-[#79a9d2]">Ideias que ganham forma</span><h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">Veja o que podemos criar para o seu negócio.</h2><p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#c5d0dc] sm:text-base">Demonstrações conceituais de interfaces — não são lojas ou sistemas de clientes ativos. Os dados exibidos são fictícios e servem apenas para ilustrar possibilidades. Cada projeto real é desenvolvido com identidade própria, de acordo com sua empresa e seus objetivos.</p></div>
+      <div className="mb-12 max-w-3xl"><span className="text-xs font-bold uppercase tracking-[.16em] text-[#79a9d2]">Ideias que ganham forma</span><h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-[#15263B] sm:text-4xl md:text-5xl">Veja o que podemos criar para o seu negócio.</h2><p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#536579] sm:text-base">Demonstrações conceituais de interfaces — não são lojas ou sistemas de clientes ativos. Os dados exibidos são fictícios e servem apenas para ilustrar possibilidades. Cada projeto real é desenvolvido com identidade própria, de acordo com sua empresa e seus objetivos.</p></div>
       <article className="mb-8 overflow-hidden rounded-3xl border border-[#d8b36a]/25 bg-[#080706] shadow-[0_20px_80px_rgba(0,0,0,.25)]">
         <div className="grid items-stretch lg:grid-cols-2">
           <a href="/demonstracoes/elysee.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração interativa Élysée" className="group relative block min-h-[280px] overflow-hidden sm:min-h-[360px]">
@@ -52,12 +52,12 @@ export function ProjectShowcase({ onRequestProject }: ShowcaseProps) {
         </div>
       </article>
       <div className="grid gap-6 sm:grid-cols-2">
-        {samples.map((sample) => <article key={sample.id} className="overflow-hidden rounded-2xl border border-white/10 bg-[#11151a] transition-colors hover:border-white/20">
+        {samples.map((sample) => <article key={sample.id} className="overflow-hidden rounded-2xl border border-[#dce4ec] bg-white shadow-[0_8px_28px_rgba(21,38,59,.06)] transition-all duration-300 hover:-translate-y-1 hover:border-[#1687B8]/30 hover:shadow-[0_18px_40px_rgba(21,38,59,.12)]">
           <div className="relative h-56 overflow-hidden border-b border-black/10 sm:h-64"><div className="absolute inset-0 p-3 sm:p-5"><div className="h-full overflow-hidden rounded-lg border border-black/10 shadow-lg"><Preview kind={sample.kind}/></div></div><span className="absolute bottom-3 left-4 rounded bg-white/90 px-2.5 py-1 text-[9px] font-bold uppercase tracking-wide text-[#27313a]">{sample.label} • DEMO</span></div>
-          <div className="p-5 sm:p-6"><h3 className="text-xl font-bold text-white">{sample.title}</h3><p className="mt-2 min-h-[3rem] text-sm leading-relaxed text-gray-400">{sample.description}</p><button onClick={()=>onRequestProject(sample.title, 'Gostei do exemplo '+sample.title+' exibido no site e gostaria de desenvolver uma solução semelhante, personalizada para minha empresa.')} className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#e8edf2] px-4 py-3 text-xs font-bold text-[#1d2935] transition hover:bg-white">{sample.action}<ArrowUpRight size={14}/></button></div>
+          <div className="p-5 sm:p-6"><h3 className="text-xl font-bold text-[#15263B]">{sample.title}</h3><p className="mt-2 min-h-[3rem] text-sm leading-relaxed text-[#536579]">{sample.description}</p><button onClick={()=>onRequestProject(sample.title, 'Gostei do exemplo '+sample.title+' exibido no site e gostaria de desenvolver uma solução semelhante, personalizada para minha empresa.')} className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#e8edf2] px-4 py-3 text-xs font-bold text-[#1d2935] transition hover:bg-white">{sample.action}<ArrowUpRight size={14}/></button></div>
         </article>)}
       </div>
-      <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-7 sm:flex-row sm:items-center"><p className="text-sm text-gray-400">Seu projeto pode ter outro visual, outras funções e a identidade da sua marca.</p><span className="text-xs font-semibold text-[#a8b8c7]">Design personalizado • Desenvolvimento sob medida</span></div>
+      <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[#dce4ec] pt-7 sm:flex-row sm:items-center"><p className="text-sm text-[#536579]">Seu projeto pode ter outro visual, outras funções e a identidade da sua marca.</p><span className="text-xs font-semibold text-[#405367]">Design personalizado • Desenvolvimento sob medida</span></div>
     </div>
   </section>;
 }
