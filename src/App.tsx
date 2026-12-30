@@ -72,7 +72,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0a0c10] text-[#f3f4f6] relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-[#F5F7FA] text-[#15263B] relative overflow-hidden font-sans">
       
       {/* Dynamic Animated Particle Fields & Color Bloom Background */}
       <AnimatedBackground />
@@ -96,7 +96,7 @@ export default function App() {
                 className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 hover:border-white/20 transition-all duration-300 backdrop-blur-md mb-6 hover:shadow-[0_0_15px_rgba(255,255,255,0.05)] cursor-pointer select-none"
               >
                 <Sparkles size={14} className="text-[#00befc] animate-spin-pulse" />
-                <span className="text-[11px] font-bold text-gray-200 tracking-widest uppercase">
+                <span className="text-[11px] font-bold text-[#536579] tracking-widest uppercase">
                   SOLUÇÕES DIGITAIS SOB MEDIDA
                 </span>
               </motion.div>
@@ -106,7 +106,7 @@ export default function App() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.1 }}
-                className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6"
+                className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-[#15263B] leading-[1.1] mb-6"
               >
                 Sites, lojas virtuais e sistemas{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-pop-blue to-pop-green drop-shadow-sm">
@@ -119,7 +119,7 @@ export default function App() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="text-base sm:text-lg md:text-xl text-gray-300 font-medium leading-relaxed max-w-2xl mb-8"
+                className="text-base sm:text-lg md:text-xl text-[#536579] font-medium leading-relaxed max-w-2xl mb-8"
               >
                 A Gencypop cria sites profissionais, lojas virtuais, landing pages e sistemas personalizados. Projetos sob medida para empresas de Goiânia, Goiás e todo o Brasil, com navegação simples, experiência mobile e foco em facilitar o contato com seus clientes.
               </motion.p>
@@ -143,7 +143,7 @@ export default function App() {
                 <button
                   id="hero-whatsapp-btn"
                   onClick={speakOnWhatsAppGeneral}
-                  className="flex items-center justify-center gap-2 bg-[#111622] hover:bg-[#161d2d] text-[#59d533] border border-white/10 hover:border-[#59d533]/40 font-bold py-4 px-8 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer text-sm tracking-wide"
+                  className="flex items-center justify-center gap-2 bg-white hover:bg-[#eef3f7] text-[#1687B8] border border-[#dce4ec] hover:border-[#48A66A]/50 font-bold py-4 px-8 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer text-sm tracking-wide"
                 >
                   <Phone size={15} className="fill-current" />
                   Falar no WhatsApp
@@ -155,21 +155,21 @@ export default function App() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="flex flex-wrap items-center gap-x-8 gap-y-3 mt-12 border-t border-white/5 pt-8 w-full"
+                className="flex flex-wrap items-center gap-x-8 gap-y-3 mt-12 border-t border-[#dce4ec] pt-8 w-full"
               >
                 <div className="flex flex-col">
-                  <span className="text-2xl font-black text-white leading-none">Sob medida</span>
-                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Soluções para sua realidade</span>
+                  <span className="text-2xl font-black text-[#15263B] leading-none">Sob medida</span>
+                  <span className="text-xs text-[#68798b] mt-1 uppercase tracking-widest font-semibold">Soluções para sua realidade</span>
                 </div>
                 <div className="w-px h-8 bg-white/10 hidden sm:block" />
                 <div className="flex flex-col">
-                  <span className="text-2xl font-black text-white leading-none">Ponta a ponta</span>
-                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Da ideia à publicação</span>
+                  <span className="text-2xl font-black text-[#15263B] leading-none">Ponta a ponta</span>
+                  <span className="text-xs text-[#68798b] mt-1 uppercase tracking-widest font-semibold">Da ideia à publicação</span>
                 </div>
                 <div className="w-px h-8 bg-white/10 hidden sm:block" />
                 <div className="flex flex-col">
                   <span className="text-2xl font-black text-[#59d533] leading-none">Próximo</span>
-                  <span className="text-xs text-gray-400 mt-1 uppercase tracking-widest font-semibold">Atendimento humanizado</span>
+                  <span className="text-xs text-[#68798b] mt-1 uppercase tracking-widest font-semibold">Atendimento humanizado</span>
                 </div>
               </motion.div>
             </div>
@@ -222,18 +222,18 @@ export default function App() {
       </header>
 
       {/* 4. SEÇÃO DE SERVIÇOS (SERVICES SECTION) */}
-      <section id="servicos" className="py-24 relative border-t border-white/5">
+      <section id="servicos" className="py-24 relative border-t border-[#dce4ec]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           
           {/* Section title header */}
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-[#00befc] bg-[#00befc]/10 px-4.5 py-1.5 rounded-full select-none">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#1687B8] bg-[#1687B8]/10 px-4.5 py-1.5 rounded-full select-none">
               Nossos Serviços
             </span>
-            <h2 id="service-section-title" className="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-4 mb-4 select-none">
+            <h2 id="service-section-title" className="text-3xl md:text-5xl font-extrabold tracking-tight text-[#15263B] mt-4 mb-4 select-none">
               Tecnologia pensada para a realidade do seu negócio
             </h2>
-            <p className="text-base md:text-lg text-gray-400 leading-relaxed">
+            <p className="text-base md:text-lg text-[#536579] leading-relaxed">
               Escolha o que seu negócio precisa hoje. A gente entende seu objetivo e desenvolve uma solução clara, profissional e preparada para crescer com você.
             </p>
           </div>
@@ -251,11 +251,11 @@ export default function App() {
 
           {/* Quick extra consult notice */}
           <div className="mt-14 text-center">
-            <p className="text-sm text-gray-400 select-none">
+            <p className="text-sm text-[#536579] select-none">
               Tem uma necessidade específica ou projeto de alta complexidade?{' '}
               <button
                 onClick={handleOpenQuoteGeneral}
-                className="text-[#00befc] font-bold hover:underline transition-all cursor-pointer inline-flex items-center gap-1 focus:outline-none"
+                className="text-[#1687B8] font-bold hover:underline transition-all cursor-pointer inline-flex items-center gap-1 focus:outline-none"
               >
                 Solicite uma reunião de Diagnóstico Gratuito
                 <ArrowUpRight size={14} className="stroke-[2]" />
@@ -270,7 +270,7 @@ export default function App() {
       <ProjectShowcase onRequestProject={handleOpenSolutionQuote} />
 
       {/* Diagnóstico interativo — quiz de captação de leads */}
-      <section id="diagnostico" className="relative border-y border-white/10 bg-[#080d14] py-20 md:py-24">
+      <section id="diagnostico" className="relative border-y border-[#dce4ec] bg-[#15263B] py-20 md:py-24">
         <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
           <div className="absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-[#00befc]/10 blur-[120px]" />
         </div>
@@ -282,7 +282,7 @@ export default function App() {
             <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl">
               Sua empresa está pronta para <span className="bg-gradient-to-r from-pop-blue to-pop-green bg-clip-text text-transparent">crescer?</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-gray-300 sm:text-base">
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#d9e3ed] sm:text-base">
               Responda a algumas perguntas rápidas e descubra como a tecnologia pode ajudar seu negócio a ganhar organização, presença digital e novas oportunidades.
             </p>
           </div>
@@ -298,7 +298,7 @@ export default function App() {
       />
 
       {/* 5. SEÇÃO DE BENEFÍCIOS (BENEFITS SECTION) */}
-      <section id="beneficios" className="py-24 relative border-t border-white/5 bg-[#080b0f]">
+      <section id="beneficios" className="py-24 relative border-t border-[#dce4ec] bg-[#eef2f6]">
         {/* Background light splash */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[70%] h-[70%] rounded-full bg-[#00befc]/2 blur-[150px] pointer-events-none" />
 
@@ -311,10 +311,10 @@ export default function App() {
               <span className="text-xs font-extrabold uppercase tracking-widest text-pop-green bg-[#59d533]/10 px-4 py-1.5 rounded-full select-none">
                 Seus Diferenciais
               </span>
-              <h2 id="benefits-section-title" className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mt-4 mb-6 leading-tight">
+              <h2 id="benefits-section-title" className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#15263B] mt-4 mb-6 leading-tight">
                 Por que desenvolver com a Gencypop?
               </h2>
-              <p className="text-gray-400 text-base leading-relaxed mb-8">
+              <p className="text-[#536579] text-base leading-relaxed mb-8">
                 Unimos excelência técnica, prazos transparentes e um design impecável focado no crescimento de negócios e atração orgânica de novos clientes.
               </p>
               
@@ -345,12 +345,12 @@ export default function App() {
       </section>
 
       {/* 7. COMO TRABALHAMOS */}
-      <section id="depoimentos" className="py-24 relative border-t border-white/5 bg-[#080b0f]">
+      <section id="depoimentos" className="py-24 relative border-t border-[#dce4ec] bg-[#eef2f6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-extrabold uppercase tracking-widest text-pop-blue bg-[#00befc]/10 px-4 py-1.5 rounded-full">Nosso processo</span>
-            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-4 mb-4">Clareza em cada etapa do projeto</h2>
-            <p className="text-sm md:text-base text-gray-400">Você acompanha a evolução da solução desde a primeira conversa até a publicação.</p>
+            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-[#15263B] mt-4 mb-4">Clareza em cada etapa do projeto</h2>
+            <p className="text-sm md:text-base text-[#536579]">Você acompanha a evolução da solução desde a primeira conversa até a publicação.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
@@ -359,10 +359,10 @@ export default function App() {
               { number: '03', title: 'Desenvolvimento', description: 'Construímos a solução com acompanhamento e validações ao longo do caminho.' },
               { number: '04', title: 'Entrega', description: 'Apresentamos o projeto, orientamos a utilização e alinhamos o suporte.' }
             ].map((step) => (
-              <div key={step.number} className="rounded-2xl border border-white/10 bg-white/[0.025] p-6 hover:border-[#00befc]/30 hover:bg-white/[0.04] transition-all">
+              <div key={step.number} className="rounded-2xl border border-[#dce4ec] bg-white p-6 shadow-sm hover:border-[#1687B8]/30 hover:bg-[#f9fbfd] transition-all">
                 <span className="text-sm font-black tracking-widest text-[#00befc]">{step.number}</span>
-                <h3 className="mt-5 text-lg font-bold text-white">{step.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-400">{step.description}</p>
+                <h3 className="mt-5 text-lg font-bold text-[#15263B]">{step.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#536579]">{step.description}</p>
               </div>
             ))}
           </div>
@@ -370,7 +370,7 @@ export default function App() {
       </section>
 
       {/* 8. CTA FINAL */}
-      <section className="py-20 relative overflow-hidden border-t border-white/5 bg-gradient-to-b from-[#0a0c10] to-[#0d121c]">
+      <section className="py-20 relative overflow-hidden border-t border-[#dce4ec] bg-gradient-to-b from-[#15263B] to-[#203a55]">
         {/* Colorful glowing spot decorations */}
         <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 rounded-full bg-pop-blue/10 blur-[100px] pointer-events-none" />
         <div className="absolute bottom-0 right-0 w-80 h-80 rounded-full bg-pop-green/5 blur-[120px] pointer-events-none" />
@@ -410,7 +410,7 @@ export default function App() {
       </section>
 
       {/* 9. RODAPÉ (FOOTER) */}
-      <footer id="contato" className="bg-[#05070a] pt-16 pb-12 border-t border-white/5 relative z-10">
+      <footer id="contato" className="bg-[#05070a] pt-16 pb-12 border-t border-[#dce4ec] relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-8 mb-12">
@@ -515,7 +515,7 @@ export default function App() {
           </div>
 
           {/* Bottom Copyright declaration */}
-          <div className="border-t border-white/5 pt-8 mt-8 flex flex-col md:flex-row items-center justify-between text-[11px] text-gray-500">
+          <div className="border-t border-[#dce4ec] pt-8 mt-8 flex flex-col md:flex-row items-center justify-between text-[11px] text-gray-500">
             <p className="select-none text-center md:text-left">
               © GENCYPOP — Todos os direitos reservados.
             </p>
