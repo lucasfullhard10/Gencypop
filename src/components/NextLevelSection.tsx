@@ -90,15 +90,29 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
           <div className="overflow-hidden rounded-[1.75rem] border border-[#dce4ec] bg-[#f5f7fa] shadow-[0_24px_65px_rgba(21,38,59,.12)]">
             <AnimatePresence mode="wait">
               <motion.div key={active.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: .22 }}>
-                <div className="relative overflow-hidden bg-[#15263B] text-white"><div className="relative h-56 overflow-hidden sm:h-72"><img src={active.image} alt={`Exemplo visual de ${active.label}`} className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]" loading="lazy"/><div className="absolute inset-0 bg-gradient-to-r from-[#101b2b]/95 via-[#101b2b]/55 to-transparent"/><div className="absolute inset-0 flex flex-col justify-center px-6 py-7 sm:px-8 sm:py-9">
-                  <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full blur-3xl" style={{ background: active.accent + '40' }} />
-                  <div className="relative">
-                    <span className="text-[10px] font-extrabold uppercase tracking-[.2em]" style={{ color: active.accent === '#28734c' ? '#9de0b6' : '#9bd9f4' }}>{active.preview}</span>
-                    <h3 className="mt-3 whitespace-pre-line text-2xl font-extrabold leading-tight sm:text-3xl">{active.previewTitle}</h3>
-                    <p className="mt-3 text-xs text-[#c5d4e2]">{active.previewDetail}</p>
-                    
-                    <p className="mt-4 text-[9px] text-[#aebfd0]">Visual ilustrativo • Projeto demonstrativo, não é um cliente real</p>
-                  </div></div>
+                <div className="relative overflow-hidden bg-[#15263B] text-white">
+                  <div className="relative h-56 overflow-hidden sm:h-72">
+                    <img
+                      src={active.image}
+                      alt={`Exemplo visual de ${active.label}`}
+                      className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#101b2b]/95 via-[#101b2b]/55 to-transparent" />
+                    <div className="absolute inset-0 flex flex-col justify-center px-6 py-7 sm:px-8 sm:py-9">
+                      <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full blur-3xl" style={{ background: active.accent + '40' }} />
+                      <div className="relative">
+                        <span className="text-[10px] font-extrabold uppercase tracking-[.2em]" style={{ color: active.accent === '#28734c' ? '#9de0b6' : '#9bd9f4' }}>
+                          {active.preview}
+                        </span>
+                        <h3 className="mt-3 whitespace-pre-line text-2xl font-extrabold leading-tight sm:text-3xl">
+                          {active.previewTitle}
+                        </h3>
+                        <p className="mt-3 text-xs text-[#c5d4e2]">{active.previewDetail}</p>
+                        <p className="mt-4 text-[9px] text-[#aebfd0]">Visual ilustrativo • Projeto demonstrativo, não é um cliente real</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
                 <div className="p-6 sm:p-8">
                   <span className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#1687B8]">Uma possibilidade para o seu negócio</span>
