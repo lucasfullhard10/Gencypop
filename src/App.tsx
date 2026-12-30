@@ -308,7 +308,7 @@ export default function App() {
             </p>
           </div>
 
-          <DiagnosticQuiz />
+          <DiagnosticQuiz initialInterest={welcomeNeed} />
         </div>
       </section>
 
