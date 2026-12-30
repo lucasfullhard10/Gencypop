@@ -5,7 +5,7 @@ import { ArrowRight, Building2, ShoppingBag, Utensils, Truck, BriefcaseBusiness,
 const segments = [
   {
     id: 'comercio', label: 'Loja ou comércio', icon: ShoppingBag,
-    eyebrow: 'Vitrine digital + gestão',
+    eyebrow: 'Vitrine digital + gestão', image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=1400&q=85',
     title: 'Seus produtos, sua marca, novas possibilidades.',
     description: 'Uma loja online para apresentar seu catálogo, receber pedidos e facilitar a jornada de compra.',
     features: ['Catálogo de produtos', 'Pedidos online', 'Painel de gestão'],
@@ -14,7 +14,7 @@ const segments = [
   },
   {
     id: 'gastronomia', label: 'Restaurante ou delivery', icon: Utensils,
-    eyebrow: 'Cardápio digital + pedidos',
+    eyebrow: 'Cardápio digital + pedidos', image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1400&q=85',
     title: 'Deixe seu cardápio fácil de encontrar e pedir.',
     description: 'Uma experiência digital com seus pratos, informações e caminho simples para o cliente fazer o pedido.',
     features: ['Cardápio digital', 'Pedidos pelo WhatsApp', 'Informações e horários'],
@@ -23,7 +23,7 @@ const segments = [
   },
   {
     id: 'logistica', label: 'Transportes e logística', icon: Truck,
-    eyebrow: 'Sistema + organização',
+    eyebrow: 'Sistema + organização', image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85',
     title: 'Transforme controles manuais em processos claros.',
     description: 'Sistemas personalizados para centralizar informações, acompanhar operações e reduzir tarefas repetitivas.',
     features: ['Painel operacional', 'Controle de registros', 'Relatórios personalizados'],
@@ -32,7 +32,7 @@ const segments = [
   },
   {
     id: 'servicos', label: 'Prestadores de serviços', icon: BriefcaseBusiness,
-    eyebrow: 'Site profissional + contatos',
+    eyebrow: 'Site profissional + contatos', image: 'https://images.unsplash.com/photo-1460925895917-af 或?auto=format&fit=crop&w=1400&q=85',
     title: 'Apresente seu trabalho com confiança.',
     description: 'Um site profissional para explicar seus serviços, mostrar diferenciais e facilitar o contato de novos clientes.',
     features: ['Apresentação profissional', 'Serviços e diferenciais', 'Contato direto'],
@@ -41,7 +41,7 @@ const segments = [
   },
   {
     id: 'empresa', label: 'Empresa ou escritório', icon: Building2,
-    eyebrow: 'Presença digital + automação',
+    eyebrow: 'Presença digital + automação', image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85',
     title: 'Mais clareza para sua marca e seus processos.',
     description: 'Combine um site institucional com ferramentas digitais sob medida para as necessidades da sua equipe.',
     features: ['Site institucional', 'Formulários e captação', 'Processos personalizados'],
@@ -90,7 +90,7 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
           <div className="overflow-hidden rounded-[1.75rem] border border-[#dce4ec] bg-[#f5f7fa] shadow-[0_24px_65px_rgba(21,38,59,.12)]">
             <AnimatePresence mode="wait">
               <motion.div key={active.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: .22 }}>
-                <div className="relative overflow-hidden bg-[#15263B] px-6 py-7 text-white sm:px-8 sm:py-9">
+                <div className="relative overflow-hidden bg-[#15263B] text-white"><div className="relative h-56 overflow-hidden sm:h-72"><img src={active.image} alt={`Exemplo visual de ${active.label}`} className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]" loading="lazy"/><div className="absolute inset-0 bg-gradient-to-r from-[#101b2b]/95 via-[#101b2b]/55 to-transparent"/><div className="absolute inset-0 flex flex-col justify-center px-6 py-7 sm:px-8 sm:py-9">
                   <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full blur-3xl" style={{ background: active.accent + '40' }} />
                   <div className="relative">
                     <span className="text-[10px] font-extrabold uppercase tracking-[.2em]" style={{ color: active.accent === '#28734c' ? '#9de0b6' : '#9bd9f4' }}>{active.preview}</span>
@@ -100,7 +100,7 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
                       {[0,1,2].map((n) => <div key={n} className="rounded-lg border border-white/10 bg-white/[0.08] p-2 sm:p-3"><div className="h-1.5 rounded-full bg-white/25" /><div className="mt-2 h-8 rounded-md sm:h-12" style={{ background: active.accent + (n === 1 ? '50' : '30') }} /><div className="mt-2 h-1.5 w-2/3 rounded-full bg-white/20" /></div>)}
                     </div>
                     <p className="mt-4 text-[9px] text-[#aebfd0]">Visual ilustrativo • Projeto demonstrativo, não é um cliente real</p>
-                  </div>
+                  </div></div>
                 </div>
                 <div className="p-6 sm:p-8">
                   <span className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#1687B8]">Uma possibilidade para o seu negócio</span>
