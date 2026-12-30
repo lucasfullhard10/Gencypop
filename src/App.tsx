@@ -21,6 +21,7 @@ import { SolutionsSection } from './components/SolutionsSection';
 import { DiagnosticQuiz } from './components/DiagnosticQuiz';
 import { ProjectShowcase } from './components/ProjectShowcase';
 import { SolutionToast } from './components/SolutionToast';
+import { NextLevelSection } from './components/NextLevelSection';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -254,6 +255,9 @@ export default function App() {
           </div>
         </div>
       </header>
+
+      {/* Experiência interativa: imagine soluções digitais para diferentes segmentos */}
+      <NextLevelSection onRequestProject={handleOpenSolutionQuote} />
 
       {/* 4. SEÇÃO DE SERVIÇOS (SERVICES SECTION) */}
       <section id="servicos" className="py-24 relative border-t border-[#dce4ec]">
