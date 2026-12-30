@@ -47,12 +47,12 @@ const PACKAGES: SolutionPackage[] = [
   {
     id: 'landing-page',
     name: 'Plano Landing Page',
-    price: 'R$ 497',
+    price: '',
     medal: '🥉',
     medalColor: 'text-[#986b18]',
     cardStyle: 'border-[#dce4ec] hover:border-[#cd7f32]/40 hover:shadow-[0_0_30px_rgba(205,127,50,0.12)] bg-white',
     description: 'Ideal para empresas e profissionais que desejam divulgar seus serviços e captar clientes.',
-    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Landing Page de R$ 497. Meu objetivo é...',
+    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Landing Page. Meu objetivo é...',
     benefits: [
       { text: 'Design Exclusivo', iconType: 'design' },
       { text: 'Site 100% Responsivo', iconType: 'responsive' },
@@ -66,12 +66,12 @@ const PACKAGES: SolutionPackage[] = [
   {
     id: 'one-page-premium',
     name: 'Plano Site One Page Premium',
-    price: 'R$ 697',
+    price: '',
     medal: '🥈',
     medalColor: 'text-[#68798b]',
     cardStyle: 'border-[#dce4ec] hover:border-[#9aaabd] hover:shadow-md bg-white',
     description: 'Ideal para negócios locais e prestadores de serviços que buscam uma página única moderna de altíssima conversão.',
-    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site One Page Premium de R$ 697. Meu objetivo é...',
+    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site One Page Premium. Meu objetivo é...',
     benefits: [
       { text: 'Design Exclusivo Premium', iconType: 'design' },
       { text: 'Site 100% Responsivo', iconType: 'responsive' },
@@ -85,12 +85,12 @@ const PACKAGES: SolutionPackage[] = [
   {
     id: 'site-institucional',
     name: 'Plano Site Institucional',
-    price: 'R$ 997',
+    price: '',
     medal: '🥇',
     medalColor: 'text-[#986b18]',
     cardStyle: 'border-[#dce4ec] hover:border-[#c5a45c] hover:shadow-md bg-white',
     description: 'Ideal para empresas consolidadas que precisam de uma estrutura completa com múltiplas seções para transmitir autoridade.',
-    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Institucional de R$ 997. Meu objetivo é...',
+    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Institucional. Meu objetivo é...',
     benefits: [
       { text: 'Design Corporativo Exclusivo', iconType: 'design' },
       { text: 'Site 100% Responsivo', iconType: 'responsive' },
@@ -105,7 +105,7 @@ const PACKAGES: SolutionPackage[] = [
   {
     id: 'site-profissional',
     name: 'Plano Site Profissional',
-    price: 'R$ 1.297',
+    price: '',
     medal: '⭐',
     medalColor: 'text-[#1687B8]',
     isPopular: true,
@@ -113,7 +113,7 @@ const PACKAGES: SolutionPackage[] = [
     badgeStyle: 'from-[#1687B8] to-[#126b91] text-[#15263B] shadow-[0_0_15px_rgba(0,190,252,0.4)] ',
     cardStyle: 'border-[#1687B8]/45 bg-white shadow-[0_12px_35px_rgba(21,38,59,.08)] hover:border-[#00befc] scale-[1.02] lg:scale-[1.04] z-10 ring-1 ring-[#1687B8]/15',
     description: 'Uma opção completa para negócios que buscam fortalecer posicionamento, conversão e credibilidade.',
-    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Profissional de R$ 1.297 (Mais Vendido). Meu objetivo é...',
+    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Profissional (Mais Vendido). Meu objetivo é...',
     benefits: [
       { text: 'Design Premium Ultra Exclusivo', iconType: 'design' },
       { text: 'Site 100% Responsivo Premium', iconType: 'responsive' },
@@ -128,12 +128,12 @@ const PACKAGES: SolutionPackage[] = [
   {
     id: 'loja-virtual',
     name: 'Plano Loja Virtual',
-    price: 'R$ 2.497',
+    price: '',
     medal: '🛍️',
     medalColor: 'text-[#8c536f]',
     cardStyle: 'border-[#dce4ec] hover:border-[#b88ca4] hover:shadow-md bg-white',
     description: 'Ideal para varejistas e lojistas que querem vender online de forma profissional com catálogo integrado e alta segurança.',
-    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Loja Virtual de R$ 2.497. Meu objetivo é...',
+    goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Loja Virtual. Meu objetivo é...',
     benefits: [
       { text: 'Design E-commerce Exclusivo', iconType: 'design' },
       { text: 'Responsivo Inteligente', iconType: 'responsive' },
@@ -148,12 +148,12 @@ const PACKAGES: SolutionPackage[] = [
   {
     id: 'sistema-web',
     name: 'Sistema Web Personalizado',
-    price: 'A partir de R$ 3.500',
+    price: '',
     medal: '💻',
     medalColor: 'text-[#28734c]',
     cardStyle: 'border-[#dce4ec] hover:border-[#79a98c] hover:shadow-md bg-white',
     description: 'Desenvolvimento sob demanda de plataformas complexas, SaaS, dashboards e sistemas internos. O valor varia conforme a complexidade do projeto.',
-    goalPlaceholder: 'Olá! Gostaria de falar sobre o Sistema Web Personalizado (A partir de R$ 3.500). Meu projeto envolve...',
+    goalPlaceholder: 'Olá! Gostaria de falar sobre o Sistema Web Personalizado. Meu projeto envolve...',
     benefits: [
       { text: 'Design e UI/UX Sob Medida', iconType: 'design' },
       { text: 'Responsivo de alta complexidade', iconType: 'responsive' },
@@ -212,13 +212,13 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
             className="inline-flex items-center gap-1.5 px-4.5 py-1.5 rounded-full bg-[#00befc]/8 border border-[#00befc]/15 text-[#00befc] text-xs font-bold tracking-widest uppercase mb-4"
           >
             <Rocket size={13} className="" />
-            SOLUÇÕES E INVESTIMENTO
+            SOLUÇÕES PARA SEU NEGÓCIO
           </motion.div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#15263B] mb-4">
             Soluções digitais para apoiar o crescimento da sua empresa
           </h2>
           <p className="text-base sm:text-lg text-[#536579]">
-            Ajudamos empresas a conquistar mais visibilidade, credibilidade e clientes através da internet.
+            Conheça nossas soluções. O investimento é definido conforme os objetivos, recursos e escopo de cada projeto.
           </p>
         </div>
 
@@ -264,23 +264,10 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
                     {pkg.description}
                   </p>
 
-                  {/* Investment Price Box */}
-                  <div className="my-5 p-4 rounded-2xl bg-[#f4f7fa] border border-[#dce4ec] group-hover:bg-[#eef3f7] transition-all duration-300">
-                    <span className="text-[#536579] text-xs uppercase font-bold tracking-wider block mb-1">Investimento único</span>
-                    <div className="flex items-baseline gap-1.5">
-                      {pkg.price.toLowerCase().includes('a partir') ? (
-                        <span className="text-xl sm:text-2xl font-black text-[#15263B] tracking-tight">
-                          {pkg.price}
-                        </span>
-                      ) : (
-                        <>
-                          <span className="text-2xl sm:text-3xl font-black text-[#15263B] tracking-tight">
-                            {pkg.price}
-                          </span>
-                          <span className="text-gray-400 text-xs font-semibold">/projeto</span>
-                        </>
-                      )}
-                    </div>
+                  {/* Conversa personalizada em vez de preço fixo */}
+                  <div className="my-5 rounded-2xl bg-[#eaf4ee] border border-[#cfe3d6] p-4">
+                    <span className="block text-sm font-bold text-[#205d3d]">Projeto sob medida</span>
+                    <p className="mt-1 text-xs leading-relaxed text-[#405367]">Converse com nossa equipe para definir escopo, prazo e investimento de acordo com sua necessidade.</p>
                   </div>
 
                   {/* Features & Benefits included list */}
@@ -303,10 +290,10 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
                   className={`w-full py-3.5 px-5 rounded-2xl text-xs font-extrabold tracking-wider uppercase text-center cursor-pointer transition-all duration-300 ${
                     isHighlight 
                       ? 'bg-[#00befc] hover:bg-[#009ecc] text-white shadow-[0_4px_20px_rgba(0,190,252,0.35)] hover:shadow-[0_4px_30px_rgba(0,190,252,0.5)] border border-transparent'
-                      : 'bg-white/5 hover:bg-gradient-to-r hover:from-[#00befc] hover:to-blue-600 border border-white/10 hover:border-transparent text-white'
+                      : 'bg-[#15263B] hover:bg-[#203a55] border border-[#15263B] text-white'
                   }`}
                 >
-                  Solicitar Orçamento
+                  Quero meu projeto
                 </button>
               </motion.div>
             );
