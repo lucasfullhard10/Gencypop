@@ -38,7 +38,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
   // Safe helper to dynamically retrieve Lucide Icons
   const renderIcon = (iconName: string) => {
     const IconComponent = SERVICE_ICONS[iconName] ?? HelpCircle;
-    return <IconComponent className="h-7 w-7 text-white" />;
+    return <IconComponent className="h-7 w-7 text-[#15263B]" />;
   };
 
   const getGlowColor = (id: string) => {
@@ -76,7 +76,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
       <div className="flex flex-1 flex-col">
         {/* Header Icon + Badge */}
         <div className="flex items-center justify-between mb-5">
-          <div className={`p-4 rounded-2xl bg-white/5 border border-white/10 group-hover:scale-110 transition-transform duration-300 flex items-center justify-center`}>
+          <div className={`p-4 rounded-2xl bg-[#eef3f7] border border-[#dce4ec] group-hover:scale-110 transition-transform duration-300 flex items-center justify-center`}>
             {renderIcon(service.iconName)}
           </div>
           
@@ -88,20 +88,20 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
         </div>
 
         {/* Title */}
-        <h4 className="text-xl font-bold text-white mb-3 group-hover:text-[#00befc] transition-colors leading-snug">
+        <h4 className="text-xl font-bold text-[#15263B] mb-3 group-hover:text-[#1687B8] transition-colors leading-snug">
           {service.name}
         </h4>
 
         {/* Short Description */}
-        <p className="text-sm text-gray-400 group-hover:text-gray-300 transition-colors leading-relaxed mb-6">
+        <p className="text-sm text-[#536579] group-hover:text-[#34495e] transition-colors leading-relaxed mb-6">
           {service.shortDesc}
         </p>
 
         {/* Core Sub-features bullet lines */}
         {service.features && (
-          <ul className="mb-5 space-y-2 border-t border-white/5 pt-4">
+          <ul className="mb-5 space-y-2 border-t border-[#dce4ec] pt-4">
             {service.features.map((feature, idx) => (
-              <li key={idx} className="flex items-center gap-2.5 text-xs text-gray-400">
+              <li key={idx} className="flex items-center gap-2.5 text-xs text-[#536579]">
                 <span className={`w-1.5 h-1.5 rounded-full bg-gradient-to-r ${getBorderGradient(service.id)}`} />
                 {feature}
               </li>
@@ -115,7 +115,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
       {/* Primary conversion CTA */}
       <button
         onClick={() => onSelect(service)}
-        className="relative mt-4 flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-xl px-5 py-3 text-xs font-bold uppercase tracking-wider transition-all group-hover:shadow-[0_4px_12px_rgba(0,0,0,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#59d533] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1319]"
+        className="relative mt-4 flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-xl px-5 py-3 text-xs font-bold uppercase tracking-wider transition-all group-hover:shadow-[0_4px_12px_rgba(0,0,0,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#59d533] focus-visible:ring-offset-2 focus-visible:ring-offset-white"
       >
         {/* Background gradient mask */}
         <div className={`absolute inset-0 bg-gradient-to-r ${getBorderGradient(service.id)} opacity-90 transition-opacity duration-300 group-hover:opacity-100`} />
