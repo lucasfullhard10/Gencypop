@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
   };
 
   return (
-    <nav className={`fixed inset-x-0 top-0 z-40 w-full transition-all duration-300 ${isScrolled ? 'border-b border-white/[0.08] bg-[#080b10]/90 py-2.5 shadow-[0_12px_40px_rgba(0,0,0,.28)] backdrop-blur-2xl' : 'bg-gradient-to-b from-[#080b10]/70 to-transparent py-4'}`}>
+    <nav className={`fixed inset-x-0 top-0 z-40 w-full transition-all duration-300 ${isScrolled ? 'border-b border-[#dce4ec] bg-white/95 py-2.5 shadow-[0_12px_40px_rgba(0,0,0,.28)] backdrop-blur-2xl' : 'bg-gradient-to-b from-white/95 to-white/70 py-4'}`}>
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#inicio" onClick={() => setIsOpen(false)} className="flex shrink-0 items-center rounded-lg focus-visible:outline-none" aria-label="Gencypop — início">
           <Logo iconSize={32} />
@@ -65,7 +65,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
 
         <div className="hidden items-center gap-5 xl:flex">
           {navLinks.map((link) => (
-            <a key={link.id} href={link.href} className={`relative py-2 text-[12px] font-semibold tracking-wide transition-colors hover:text-white ${activeSection === link.id ? 'text-[#55c9f5]' : 'text-gray-400'}`}>
+            <a key={link.id} href={link.href} className={`relative py-2 text-[12px] font-semibold tracking-wide transition-colors hover:text-[#15263B] ${activeSection === link.id ? 'text-[#1687B8]' : 'text-[#536579]'}`}>
               {link.name}
               {activeSection === link.id && <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-gradient-to-r from-[#38bdf8] to-[#8bdc65]" />}
             </a>
@@ -78,16 +78,16 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
           </button>
         </div>
 
-        <button onClick={() => setIsOpen(!isOpen)} className="rounded-xl border border-white/10 bg-white/[0.04] p-2.5 text-gray-200 transition hover:border-white/20 hover:bg-white/10 xl:hidden" aria-label={isOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={isOpen} aria-controls="mobile-navigation">
+        <button onClick={() => setIsOpen(!isOpen)} className="rounded-xl border border-[#dce4ec] bg-white p-2.5 text-[#15263B] transition hover:border-white/20 hover:bg-white/10 xl:hidden" aria-label={isOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={isOpen} aria-controls="mobile-navigation">
           {isOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
       </div>
 
       {isOpen && (
-        <div id="mobile-navigation" className="fixed inset-0 top-[72px] z-40 overflow-y-auto border-t border-white/10 bg-[#080b10]/[.98] px-5 pb-8 pt-5 backdrop-blur-2xl xl:hidden">
+        <div id="mobile-navigation" className="fixed inset-0 top-[72px] z-40 overflow-y-auto border-t border-white/10 bg-white/[.98] px-5 pb-8 pt-5 backdrop-blur-2xl xl:hidden">
           <div className="mx-auto flex max-w-xl flex-col gap-1">
             {navLinks.map((link, index) => (
-              <a key={link.id} href={link.href} onClick={() => setIsOpen(false)} className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-base font-semibold transition ${activeSection === link.id ? 'bg-[#38bdf8]/10 text-[#70d4fb]' : 'text-gray-300 hover:bg-white/[0.05] hover:text-white'}`}>
+              <a key={link.id} href={link.href} onClick={() => setIsOpen(false)} className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-base font-semibold transition ${activeSection === link.id ? 'bg-[#38bdf8]/10 text-[#70d4fb]' : 'text-gray-300 hover:bg-white/[0.05] hover:text-[#15263B]'}`}>
                 <span>{link.name}</span><span className="text-xs text-gray-600">0{index + 1}</span>
               </a>
             ))}
