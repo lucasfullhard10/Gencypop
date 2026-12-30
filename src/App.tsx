@@ -22,6 +22,7 @@ import { DiagnosticQuiz } from './components/DiagnosticQuiz';
 import { ProjectShowcase } from './components/ProjectShowcase';
 import { SolutionToast } from './components/SolutionToast';
 import { NextLevelSection } from './components/NextLevelSection';
+import { DecisionFAQ } from './components/DecisionFAQ';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -381,6 +382,9 @@ export default function App() {
 
         </div>
       </section>
+
+      {/* FAQ de decisão: responde objeções e explica escopo com transparência */}
+      <DecisionFAQ onRequestProject={handleOpenQuoteGeneral} />
 
       {/* 7. COMO TRABALHAMOS */}
       <section id="depoimentos" className="py-24 relative border-t border-[#dce4ec] bg-[#eef2f6]">
