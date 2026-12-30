@@ -26,6 +26,28 @@ export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
   const [selectedService, setSelectedService] = useState<Service | null>(null);
 
+  // Scroll reveal: reveal sections and cards as the visitor explores the page.
+  useEffect(() => {
+    const targets = document.querySelectorAll(
+      'main section > .max-w-7xl, section > .relative.z-10, #service-grid > *, #benefits-grid > *, #depoimentos .grid > *, #exemplos .grid > *'
+    );
+    if (!('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -45px 0px' });
+    targets.forEach((target, index) => {
+      target.classList.add('scroll-reveal');
+      target.style.setProperty('--reveal-delay', `${Math.min(index % 6, 5) * 70}ms`);
+      observer.observe(target);
+    });
+    return () => observer.disconnect();
+  }, []);
+
   useEffect(() => {
     const isGuide = window.location.pathname.replace(/\/+$/, '') === '/guia-digital';
     if (isGuide) {
