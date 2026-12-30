@@ -34,7 +34,7 @@ export const BenefitItem: React.FC<BenefitItemProps> = ({ benefit, index }) => {
   // Safe helper to dynamically retrieve Lucide Icons
   const renderIcon = (iconName: string) => {
     const IconComponent = BENEFIT_ICONS[iconName] ?? Check;
-    return <IconComponent className="h-6 w-6 text-[#00befc]" />;
+    return <IconComponent className="h-6 w-6 text-[#1687B8]" />;
   };
 
   // Give a staggering animation delay based on element index
@@ -53,7 +53,7 @@ export const BenefitItem: React.FC<BenefitItemProps> = ({ benefit, index }) => {
 
   const getBgIconColor = (idx: number) => {
     const iconBgs = [
-      'bg-[#00befc]/10 text-[#00befc]',
+      'bg-[#00befc]/10 text-[#1687B8]',
       'bg-[#59d533]/10 text-[#59d533]',
       'bg-[#fca71a]/10 text-[#fca71a]',
       'bg-[#ea2e3f]/10 text-[#ea2e3f]'
@@ -67,7 +67,7 @@ export const BenefitItem: React.FC<BenefitItemProps> = ({ benefit, index }) => {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.4, delay }}
-      className={`group flex items-start gap-4 p-5 rounded-2xl bg-[#0f1319]/40 border border-white/5 hover:bg-[#0f1319]/80 transition-all duration-300 ${getBorderColor(index)}`}
+      className={`group flex items-start gap-4 p-5 rounded-2xl bg-white border border-[#dce4ec] hover:bg-[#f9fbfd] shadow-sm transition-all duration-300 ${getBorderColor(index)}`}
     >
       {/* Icon Frame */}
       <div className={`p-3 rounded-xl flex-shrink-0 transition-all duration-300 group-hover:scale-110 ${getBgIconColor(index)}`}>
@@ -76,10 +76,10 @@ export const BenefitItem: React.FC<BenefitItemProps> = ({ benefit, index }) => {
 
       {/* Description */}
       <div>
-        <h5 className="text-base font-bold text-white mb-1 group-hover:text-white transition-colors">
+        <h5 className="text-base font-bold text-[#15263B] mb-1 group-hover:text-[#15263B] transition-colors">
           {benefit.title}
         </h5>
-        <p className="text-sm text-gray-400 group-hover:text-gray-300 leading-relaxed transition-colors">
+        <p className="text-sm text-[#536579] group-hover:text-[#34495e] leading-relaxed transition-colors">
           {benefit.description}
         </p>
       </div>
