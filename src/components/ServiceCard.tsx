@@ -53,11 +53,11 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
 
   const getBorderGradient = (id: string) => {
     switch(id) {
-      case 'ct-sites': return 'from-pop-blue to-[#0072b5]';
-      case 'ecommerce': return 'from-pop-green to-[#359c12]';
-      case 'landing-pages': return 'from-pop-orange to-pop-red';
-      case 'automations': return 'from-pop-red to-[#b51220]';
-      default: return 'from-pop-blue to-pop-green';
+      case 'ct-sites': return 'from-[#1687B8] to-[#126b91]';
+      case 'ecommerce': return 'from-[#28734c] to-[#205d3d]';
+      case 'landing-pages': return 'from-[#986b18] to-[#a33a46]';
+      case 'automations': return 'from-[#a33a46] to-[#7c2631]';
+      default: return 'from-[#1687B8] to-[#28734c]';
     }
   };
 
@@ -68,7 +68,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.5 }}
       whileHover={{ y: -6 }}
-      className={`group relative flex h-full flex-col overflow-hidden rounded-3xl p-5 transition-all duration-300 glass-effect glass-effect-hover sm:p-6 ${getGlowColor(service.id)}`}
+      className={`group relative flex h-full flex-col overflow-hidden rounded-3xl p-5 transition-all duration-300 bg-white border border-[#dce4ec] shadow-sm hover:shadow-md sm:p-6 ${getGlowColor(service.id)}`}
     >
       {/* Decorative Blur Background Circle */}
       <div className="absolute -top-10 -right-10 w-24 h-24 bg-white/2 rounded-full blur-2xl group-hover:bg-white/5 transition-all" />
@@ -93,7 +93,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
         </h4>
 
         {/* Short Description */}
-        <p className="text-sm text-[#536579] group-hover:text-[#34495e] transition-colors leading-relaxed mb-6">
+        <p className="text-sm text-[#405367] group-hover:text-[#26384a] transition-colors leading-relaxed mb-6">
           {service.shortDesc}
         </p>
 
@@ -101,7 +101,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelect }) =
         {service.features && (
           <ul className="mb-5 space-y-2 border-t border-[#dce4ec] pt-4">
             {service.features.map((feature, idx) => (
-              <li key={idx} className="flex items-center gap-2.5 text-xs text-[#536579]">
+              <li key={idx} className="flex items-center gap-2.5 text-sm text-[#405367]">
                 <span className={`w-1.5 h-1.5 rounded-full bg-gradient-to-r ${getBorderGradient(service.id)}`} />
                 {feature}
               </li>
