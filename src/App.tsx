@@ -114,7 +114,7 @@ export default function App() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="text-base sm:text-lg md:text-xl text-[#536579] font-medium leading-relaxed max-w-2xl mb-8"
+                className="text-base sm:text-lg md:text-xl text-[#405367] font-medium leading-relaxed max-w-2xl mb-8"
               >
                 Desenvolvemos sites, lojas virtuais e sistemas personalizados para apresentar sua empresa, facilitar vendas e organizar processos. Cada projeto começa com o entendimento da sua necessidade e uma proposta clara de escopo, prazo e investimento.
               </motion.p>
@@ -154,7 +154,7 @@ export default function App() {
               >
                 <div className="flex flex-col">
                   <span className="text-2xl font-black text-[#15263B] leading-none">Sob medida</span>
-                  <span className="text-xs text-[#68798b] mt-1 uppercase tracking-widest font-semibold">Soluções para sua realidade</span>
+                  <span className="text-sm text-[#536579] mt-1 uppercase tracking-widest font-semibold">Soluções para sua realidade</span>
                 </div>
                 <div className="w-px h-8 bg-white/10 hidden sm:block" />
                 <div className="flex flex-col">
@@ -178,7 +178,7 @@ export default function App() {
                 className="mx-auto w-full max-w-xl overflow-hidden rounded-2xl border border-[#d8e1ea] bg-white shadow-[0_24px_70px_rgba(21,38,59,.14)]"
               >
                 <div className="flex items-center justify-between border-b border-[#e4eaf0] px-5 py-4">
-                  <div className="flex items-center gap-3"><span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#15263B] text-sm font-extrabold text-white">G</span><div><p className="text-xs font-bold text-[#15263B]">Projeto digital</p><p className="text-[10px] text-[#718096]">Exemplo de interface • Gencypop</p></div></div>
+                  <div className="flex items-center gap-3"><span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#15263B] text-sm font-extrabold text-white">G</span><div><p className="text-xs font-bold text-[#15263B]">Projeto digital</p><p className="text-xs text-[#536579]">Exemplo de interface • Gencypop</p></div></div>
                   <span className="rounded-full bg-[#eaf4ee] px-3 py-1 text-[10px] font-bold text-[#28734c]">Responsivo</span>
                 </div>
                 <div className="grid grid-cols-1 gap-3 bg-[#f4f7fa] p-4 sm:grid-cols-[1.05fr_.95fr] sm:p-5">
@@ -189,11 +189,11 @@ export default function App() {
                     <span className="mt-5 w-fit rounded-md bg-[#1687B8] px-3 py-2 text-[10px] font-bold text-white">Conheça as soluções →</span>
                   </div>
                   <div className="flex flex-col gap-3">
-                    <div className="rounded-xl border border-[#dce5ed] bg-white p-4"><div className="flex items-center justify-between"><span className="text-[9px] font-bold uppercase tracking-wider text-[#718096]">Loja virtual</span><span className="text-[9px] font-semibold text-[#28734c]">Catálogo • Pedidos</span></div><div className="mt-3 grid grid-cols-3 gap-2"><div className="h-14 rounded-md bg-gradient-to-br from-[#d9cbb9] to-[#f1e8db]"/><div className="h-14 rounded-md bg-gradient-to-br from-[#c8d5ca] to-[#edf2e9]"/><div className="h-14 rounded-md bg-gradient-to-br from-[#c4d5e4] to-[#edf3f8]"/></div><p className="mt-3 text-xs font-bold text-[#15263B]">Produtos organizados para vender</p><p className="mt-1 text-[10px] text-[#68798b]">Visual claro e navegação intuitiva</p></div>
-                    <div className="rounded-xl border border-[#dce5ed] bg-white p-4"><div className="flex items-center justify-between"><span className="text-[9px] font-bold uppercase tracking-wider text-[#718096]">Sistema web</span><span className="rounded bg-[#eaf2f8] px-2 py-1 text-[9px] font-bold text-[#176b96]">Painel</span></div><div className="mt-3 grid grid-cols-3 gap-2"><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-9 rounded bg-[#15263B]"/></div><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-7 rounded bg-[#1687B8]"/></div><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-8 rounded bg-[#28734c]"/></div></div><p className="mt-3 text-xs font-bold text-[#15263B]">Informações em um só lugar</p><p className="mt-1 text-[10px] text-[#68798b]">Recursos planejados conforme a operação</p></div>
+                    <div className="rounded-xl border border-[#dce5ed] bg-white p-4"><div className="flex items-center justify-between"><span className="text-[9px] font-bold uppercase tracking-wider text-[#718096]">Loja virtual</span><span className="text-[9px] font-semibold text-[#28734c]">Catálogo • Pedidos</span></div><div className="mt-3 grid grid-cols-3 gap-2"><div className="h-14 rounded-md bg-gradient-to-br from-[#d9cbb9] to-[#f1e8db]"/><div className="h-14 rounded-md bg-gradient-to-br from-[#c8d5ca] to-[#edf2e9]"/><div className="h-14 rounded-md bg-gradient-to-br from-[#c4d5e4] to-[#edf3f8]"/></div><p className="mt-3 text-xs font-bold text-[#15263B]">Produtos organizados para vender</p><p className="mt-1 text-xs text-[#536579]">Visual claro e navegação intuitiva</p></div>
+                    <div className="rounded-xl border border-[#dce5ed] bg-white p-4"><div className="flex items-center justify-between"><span className="text-[9px] font-bold uppercase tracking-wider text-[#718096]">Sistema web</span><span className="rounded bg-[#eaf2f8] px-2 py-1 text-[9px] font-bold text-[#176b96]">Painel</span></div><div className="mt-3 grid grid-cols-3 gap-2"><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-9 rounded bg-[#15263B]"/></div><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-7 rounded bg-[#1687B8]"/></div><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-8 rounded bg-[#28734c]"/></div></div><p className="mt-3 text-xs font-bold text-[#15263B]">Informações em um só lugar</p><p className="mt-1 text-xs text-[#536579]">Recursos planejados conforme a operação</p></div>
                   </div>
                 </div>
-                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#e4eaf0] px-5 py-3"><span className="text-[10px] text-[#68798b]">Exemplo ilustrativo de soluções digitais</span><span className="text-[10px] font-bold text-[#15263B]">Sites • E-commerce • Sistemas</span></div>
+                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#e4eaf0] px-5 py-3"><span className="text-xs text-[#536579]">Exemplo ilustrativo de soluções digitais</span><span className="text-[10px] font-bold text-[#15263B]">Sites • E-commerce • Sistemas</span></div>
               </motion.div>
             </div>
 
@@ -256,13 +256,13 @@ export default function App() {
         </div>
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto mb-10 max-w-3xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#00befc]/20 bg-[#00befc]/10 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#00befc]">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#00befc]/20 bg-[#00befc]/10 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#126b91]">
               <Sparkles size={14} /> Diagnóstico gratuito
             </span>
             <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl">
               Sua empresa está pronta para <span className="bg-gradient-to-r from-pop-blue to-pop-green bg-clip-text text-transparent">crescer?</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#d9e3ed] sm:text-base">
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#e2eaf2] sm:text-base">
               Responda a algumas perguntas rápidas e descubra como a tecnologia pode ajudar seu negócio a ganhar organização, presença digital e novas oportunidades.
             </p>
           </div>
@@ -288,7 +288,7 @@ export default function App() {
             
             {/* Highlights Header */}
             <div className="lg:col-span-5 flex flex-col items-start">
-              <span className="text-xs font-extrabold uppercase tracking-widest text-pop-green bg-[#59d533]/10 px-4 py-1.5 rounded-full select-none">
+              <span className="text-xs font-extrabold uppercase tracking-widest text-[#28734c] bg-[#28734c]/10 px-4 py-1.5 rounded-full select-none">
                 Seus Diferenciais
               </span>
               <h2 id="benefits-section-title" className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#15263B] mt-4 mb-6 leading-tight">
@@ -328,7 +328,7 @@ export default function App() {
       <section id="depoimentos" className="py-24 relative border-t border-[#dce4ec] bg-[#eef2f6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-pop-blue bg-[#00befc]/10 px-4 py-1.5 rounded-full">Nosso processo</span>
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#126b91] bg-[#1687B8]/10 px-4 py-1.5 rounded-full">Nosso processo</span>
             <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-[#15263B] mt-4 mb-4">Clareza em cada etapa do projeto</h2>
             <p className="text-sm md:text-base text-[#536579]">Você acompanha a evolução da solução desde a primeira conversa até a publicação.</p>
           </div>
@@ -372,7 +372,7 @@ export default function App() {
               Sua próxima ideia pode se tornar uma solução digital.
             </h2>
             
-            <p className="text-base md:text-lg text-gray-300 max-w-2xl leading-relaxed mb-8">
+            <p className="text-base md:text-lg text-[#e2eaf2] max-w-2xl leading-relaxed mb-8">
               Conte o que sua empresa precisa. Vamos entender o cenário e indicar um caminho possível.
             </p>
 
@@ -415,7 +415,7 @@ export default function App() {
               </h6>
               <ul className="space-y-3 font-medium text-xs">
                 <li>
-                  <a href="#inicio" className="text-gray-400 hover:text-white transition-colors">Início</a>
+                  <a href="#inicio" className="text-[#c5d0dc] hover:text-white transition-colors">Início</a>
                 </li>
                 <li>
                   <a href="#servicos" className="text-gray-400 hover:text-white transition-colors">Serviços</a>
@@ -487,7 +487,7 @@ export default function App() {
                 <span className="break-all text-xs">gencypop.suporteaocliente@gmail.com</span>
               </a>
 
-              <p className="mt-2 max-w-xs text-xs leading-relaxed text-gray-500">
+              <p className="mt-2 max-w-xs text-xs leading-relaxed text-[#aab7c5]">
                 Entre em contato para conversar sobre escopo, prazos e próximos passos do seu projeto.
               </p>
             </div>
