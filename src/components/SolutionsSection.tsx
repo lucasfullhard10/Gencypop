@@ -69,7 +69,7 @@ const PACKAGES: SolutionPackage[] = [
     price: 'R$ 697',
     medal: '🥈',
     medalColor: 'text-[#68798b]',
-    cardStyle: 'border-white/5 hover:border-slate-400/30 hover:shadow-[0_0_30px_rgba(148,163,184,0.12)] bg-[#0f1319]/40',
+    cardStyle: 'border-[#dce4ec] hover:border-[#9aaabd] hover:shadow-md bg-white',
     description: 'Ideal para negócios locais e prestadores de serviços que buscam uma página única moderna de altíssima conversão.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site One Page Premium de R$ 697. Meu objetivo é...',
     benefits: [
@@ -88,7 +88,7 @@ const PACKAGES: SolutionPackage[] = [
     price: 'R$ 997',
     medal: '🥇',
     medalColor: 'text-[#986b18]',
-    cardStyle: 'border-white/5 hover:border-amber-400/30 hover:shadow-[0_0_30px_rgba(251,191,36,0.12)] bg-[#0f1319]/40',
+    cardStyle: 'border-[#dce4ec] hover:border-[#c5a45c] hover:shadow-md bg-white',
     description: 'Ideal para empresas consolidadas que precisam de uma estrutura completa com múltiplas seções para transmitir autoridade.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Site Institucional de R$ 997. Meu objetivo é...',
     benefits: [
@@ -131,7 +131,7 @@ const PACKAGES: SolutionPackage[] = [
     price: 'R$ 2.497',
     medal: '🛍️',
     medalColor: 'text-[#8c536f]',
-    cardStyle: 'border-white/5 hover:border-pink-400/30 hover:shadow-[0_0_30px_rgba(244,114,182,0.12)] bg-[#0f1319]/40',
+    cardStyle: 'border-[#dce4ec] hover:border-[#b88ca4] hover:shadow-md bg-white',
     description: 'Ideal para varejistas e lojistas que querem vender online de forma profissional com catálogo integrado e alta segurança.',
     goalPlaceholder: 'Olá! Gostaria de um orçamento para o Plano Loja Virtual de R$ 2.497. Meu objetivo é...',
     benefits: [
@@ -151,7 +151,7 @@ const PACKAGES: SolutionPackage[] = [
     price: 'A partir de R$ 3.500',
     medal: '💻',
     medalColor: 'text-[#28734c]',
-    cardStyle: 'border-white/5 hover:border-emerald-400/30 hover:shadow-[0_0_30px_rgba(52,211,153,0.12)] bg-[#0f1319]/40',
+    cardStyle: 'border-[#dce4ec] hover:border-[#79a98c] hover:shadow-md bg-white',
     description: 'Desenvolvimento sob demanda de plataformas complexas, SaaS, dashboards e sistemas internos. O valor varia conforme a complexidade do projeto.',
     goalPlaceholder: 'Olá! Gostaria de falar sobre o Sistema Web Personalizado (A partir de R$ 3.500). Meu projeto envolve...',
     benefits: [
@@ -255,26 +255,26 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
                   </div>
 
                   {/* Package Name */}
-                  <h3 className="text-xl sm:text-2xl font-extrabold text-white mb-2 tracking-wide group-hover:text-[#00befc] transition-colors duration-200">
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#15263B] mb-2 tracking-wide group-hover:text-[#126b91] transition-colors duration-200">
                     {pkg.name}
                   </h3>
 
                   {/* Brief descriptor text */}
-                  <p className="text-xs text-gray-400 leading-relaxed mb-5 min-h-[40px]">
+                  <p className="text-sm text-[#405367] leading-relaxed mb-5 min-h-[40px]">
                     {pkg.description}
                   </p>
 
                   {/* Investment Price Box */}
-                  <div className="my-5 p-4 rounded-2xl bg-white/3 border border-white/5 group-hover:bg-white/5 transition-all duration-300">
-                    <span className="text-gray-400 text-[10px] uppercase font-bold tracking-wider block mb-1">Investimento único</span>
+                  <div className="my-5 p-4 rounded-2xl bg-[#f4f7fa] border border-[#dce4ec] group-hover:bg-[#eef3f7] transition-all duration-300">
+                    <span className="text-[#536579] text-xs uppercase font-bold tracking-wider block mb-1">Investimento único</span>
                     <div className="flex items-baseline gap-1.5">
                       {pkg.price.toLowerCase().includes('a partir') ? (
-                        <span className="text-xl sm:text-2xl font-black text-white tracking-tight">
+                        <span className="text-xl sm:text-2xl font-black text-[#15263B] tracking-tight">
                           {pkg.price}
                         </span>
                       ) : (
                         <>
-                          <span className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                          <span className="text-2xl sm:text-3xl font-black text-[#15263B] tracking-tight">
                             {pkg.price}
                           </span>
                           <span className="text-gray-400 text-xs font-semibold">/projeto</span>
@@ -284,13 +284,13 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
                   </div>
 
                   {/* Features & Benefits included list */}
-                  <div className="border-t border-white/5 pt-5 mb-8">
-                    <div className="text-[10px] uppercase font-bold text-[#00befc] tracking-widest mb-4">Recursos & Benefícios:</div>
+                  <div className="border-t border-[#dce4ec] pt-5 mb-8">
+                    <div className="text-xs uppercase font-bold text-[#126b91] tracking-widest mb-4">Recursos & Benefícios:</div>
                     <ul className="space-y-3">
                       {pkg.benefits.map((ben, index) => (
-                        <li key={index} className="flex items-start gap-3 text-xs text-gray-200 leading-relaxed group/item">
+                        <li key={index} className="flex items-start gap-3 text-sm text-[#405367] leading-relaxed group/item">
                           {renderBenefitIcon(ben.iconType)}
-                          <span className="font-medium group-hover/item:text-white transition-colors">{ben.text}</span>
+                          <span className="font-medium group-hover/item:text-[#15263B] transition-colors">{ben.text}</span>
                         </li>
                       ))}
                     </ul>
@@ -319,7 +319,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mt-16 p-8 md:p-10 rounded-3xl bg-[#0f1319]/40 border border-white/5 relative overflow-hidden"
+          className="mt-16 p-8 md:p-10 rounded-3xl bg-[#15263B] border border-[#263d55] relative overflow-hidden"
         >
           {/* Subtle background colored circle blur */}
           <div className="absolute top-1/2 left-0 -translate-y-1/2 w-48 h-48 bg-emerald-500/5 rounded-full blur-[80px]" />
@@ -334,7 +334,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
               <h3 className="text-2xl md:text-3xl font-extrabold text-white mb-4">
                 Segurança, Confiança e Entrega de Altíssimo Padrão
               </h3>
-              <p className="text-sm md:text-base text-gray-300 leading-relaxed">
+              <p className="text-sm md:text-base text-[#e2eaf2] leading-relaxed">
                 Todos os nossos projetos são desenvolvidos com acompanhamento personalizado, revisão minuciosa, aprovação completa antes da publicação e suporte especializado inicial para garantir uma entrega profissional impecável.
               </p>
             </div>
@@ -347,9 +347,9 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
                 'Aprovação antes da publicação',
                 'Suporte inicial incluso'
               ].map((item, idx) => (
-                <div key={idx} className="flex items-center gap-2.5 p-3 rounded-xl bg-white/2 border border-white/3">
+                <div key={idx} className="flex items-center gap-2.5 p-3 rounded-xl bg-white/10 border border-white/10">
                   <CheckCircle size={16} className="text-pop-green flex-shrink-0" />
-                  <span className="text-xs font-semibold text-white">{item}</span>
+                  <span className="text-sm font-semibold text-white">{item}</span>
                 </div>
               ))}
             </div>
@@ -361,7 +361,7 @@ export const SolutionsSection: React.FC<SolutionsSectionProps> = ({
           <h3 className="text-2xl sm:text-4xl font-extrabold text-white mb-4">
             Sua empresa está pronta para crescer na internet?
           </h3>
-          <p className="text-sm sm:text-base text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-base text-[#e2eaf2] mb-8 max-w-2xl mx-auto leading-relaxed">
             A GencyPop ajuda empresas a conquistar mais clientes através de sites profissionais, Google Meu Negócio, landing pages e soluções digitais modernas.
           </p>
 
