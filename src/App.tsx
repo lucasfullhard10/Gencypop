@@ -210,34 +210,56 @@ export default function App() {
               </motion.div>
             </div>
 
-            {/* Clear, professional showcase of the types of digital solutions */}
+            {/* Premium device showcase: invite visitors to imagine their own digital presence */}
             <div className="relative lg:col-span-6">
               <motion.div
-                initial={{ opacity: 0, y: 18 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="mx-auto w-full max-w-xl overflow-hidden rounded-2xl border border-[#d8e1ea] bg-white shadow-[0_24px_70px_rgba(21,38,59,.14)]"
+                initial={{ opacity: 0, y: 28, scale: 0.96 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                transition={{ duration: 0.85, delay: 0.25, ease: [0.2, 0.7, 0.2, 1] }}
+                className="relative mx-auto w-full max-w-2xl"
               >
-                <div className="flex items-center justify-between border-b border-[#e4eaf0] px-5 py-4">
-                  <div className="flex items-center gap-3"><span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#15263B] text-sm font-extrabold text-white">G</span><div><p className="text-xs font-bold text-[#15263B]">Projeto digital</p><p className="text-xs text-[#536579]">Exemplo de interface • Gencypop</p></div></div>
-                  <span className="rounded-full bg-[#eaf4ee] px-3 py-1 text-[10px] font-bold text-[#28734c]">Responsivo</span>
-                </div>
-                <div className="grid grid-cols-1 gap-3 bg-[#f4f7fa] p-4 sm:grid-cols-[1.05fr_.95fr] sm:p-5">
-                  <div className="flex flex-col justify-center rounded-xl bg-[#15263B] p-5 text-white sm:min-h-[220px]">
-                    <span className="text-[9px] font-bold uppercase tracking-[.18em] text-[#9fc9df]">Presença digital</span>
-                    <h3 className="mt-3 text-2xl font-bold leading-tight">Sua empresa, com uma apresentação à altura.</h3>
-                    <p className="mt-3 text-xs leading-relaxed text-[#d2dce7]">Design profissional, informação clara e uma experiência simples para seus clientes.</p>
-                    <span className="mt-5 w-fit rounded-md bg-[#1687B8] px-3 py-2 text-[10px] font-bold text-white">Conheça as soluções →</span>
+                <div className="absolute -inset-8 rounded-[3rem] bg-gradient-to-br from-[#1687B8]/15 via-transparent to-[#28734c]/15 blur-3xl" />
+                <div className="relative rounded-[1.35rem] border-[5px] border-[#202a36] bg-[#0b1119] p-2 shadow-[0_35px_85px_rgba(21,38,59,.32)] sm:p-3">
+                  <div className="overflow-hidden rounded-lg bg-[#f5f7fa]">
+                    <div className="flex h-7 items-center gap-1.5 border-b border-[#dce4ec] bg-white px-3">
+                      <span className="h-2 w-2 rounded-full bg-[#ef6a61]"/><span className="h-2 w-2 rounded-full bg-[#f2bd4d]"/><span className="h-2 w-2 rounded-full bg-[#62bf79]"/>
+                      <div className="ml-3 flex-1 rounded-full bg-[#f0f3f6] px-3 py-1 text-[8px] text-[#8290a0]">www.seunegocio.com.br</div>
+                    </div>
+                    <div className="relative min-h-[240px] overflow-hidden bg-gradient-to-br from-[#101b2b] via-[#1b3348] to-[#101722] p-5 text-white sm:min-h-[310px] sm:p-8">
+                      <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full bg-[#1687B8]/25 blur-3xl"/>
+                      <div className="relative flex items-center justify-between">
+                        <div className="flex items-center gap-2 text-[9px] font-extrabold tracking-widest sm:text-xs"><span className="flex h-5 w-5 items-center justify-center rounded bg-white text-[#15263B]">S</span> SUA MARCA</div>
+                        <div className="flex gap-3 text-[8px] text-[#c7d5e2] sm:text-[10px]"><span>Início</span><span>Serviços</span><span>Contato</span></div>
+                      </div>
+                      <div className="relative mt-8 grid grid-cols-[1.05fr_.95fr] items-center gap-3 sm:mt-12 sm:gap-6">
+                        <div>
+                          <span className="text-[8px] font-bold uppercase tracking-[.2em] text-[#8fd2f1] sm:text-[10px]">Presença digital profissional</span>
+                          <h3 className="mt-2 text-xl font-extrabold leading-tight sm:text-3xl">Sua empresa merece <span className="text-[#79c8ed]">se destacar.</span></h3>
+                          <p className="mt-2 max-w-[230px] text-[9px] leading-relaxed text-[#d2deea] sm:text-xs">Um site pensado para apresentar sua marca e transformar visitas em oportunidades.</p>
+                          <span className="mt-4 inline-flex items-center gap-1 rounded-md bg-[#1687B8] px-3 py-2 text-[8px] font-bold sm:text-[10px]">Conhecer soluções <ArrowRight size={10}/></span>
+                        </div>
+                        <div className="rounded-xl border border-white/15 bg-white/10 p-2 backdrop-blur-sm sm:p-3">
+                          <div className="aspect-[4/3] rounded-lg bg-gradient-to-br from-[#d7e6ef] via-[#9bb7c8] to-[#536f83] p-2 sm:p-3">
+                            <div className="flex h-full flex-col justify-end rounded-md bg-gradient-to-t from-[#172c3c]/80 to-transparent p-2 text-white"><span className="text-[7px] uppercase tracking-widest sm:text-[9px]">Projeto • Loja • Marca</span><span className="mt-1 text-xs font-bold sm:text-lg">Feito para você.</span></div>
+                          </div>
+                          <div className="mt-2 grid grid-cols-3 gap-1"><div className="h-2 rounded bg-[#8fd2f1]/60"/><div className="h-2 rounded bg-white/20"/><div className="h-2 rounded bg-white/20"/></div>
+                        </div>
+                      </div>
+                      <div className="relative mt-6 flex items-center gap-3 border-t border-white/10 pt-3 sm:mt-8"><span className="text-[8px] font-semibold text-[#c7d5e2] sm:text-[10px]">Design responsivo • Experiência intuitiva • Sua identidade</span><span className="ml-auto h-1.5 w-1.5 rounded-full bg-[#8bdc65]"/></div>
+                    </div>
                   </div>
-                  <div className="flex flex-col gap-3">
-                    <div className="rounded-xl border border-[#dce5ed] bg-white p-4"><div className="flex items-center justify-between"><span className="text-[9px] font-bold uppercase tracking-wider text-[#718096]">Loja virtual</span><span className="text-[9px] font-semibold text-[#28734c]">Catálogo • Pedidos</span></div><div className="mt-3 grid grid-cols-3 gap-2"><div className="h-14 rounded-md bg-gradient-to-br from-[#d9cbb9] to-[#f1e8db]"/><div className="h-14 rounded-md bg-gradient-to-br from-[#c8d5ca] to-[#edf2e9]"/><div className="h-14 rounded-md bg-gradient-to-br from-[#c4d5e4] to-[#edf3f8]"/></div><p className="mt-3 text-xs font-bold text-[#15263B]">Produtos organizados para vender</p><p className="mt-1 text-xs text-[#536579]">Visual claro e navegação intuitiva</p></div>
-                    <div className="rounded-xl border border-[#dce5ed] bg-white p-4"><div className="flex items-center justify-between"><span className="text-[9px] font-bold uppercase tracking-wider text-[#718096]">Sistema web</span><span className="rounded bg-[#eaf2f8] px-2 py-1 text-[9px] font-bold text-[#176b96]">Painel</span></div><div className="mt-3 grid grid-cols-3 gap-2"><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-9 rounded bg-[#15263B]"/></div><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-7 rounded bg-[#1687B8]"/></div><div className="rounded-md bg-[#f3f6f9] p-2"><span className="block h-1 w-6 rounded bg-[#9db5c8]"/><span className="mt-2 block h-3 w-8 rounded bg-[#28734c]"/></div></div><p className="mt-3 text-xs font-bold text-[#15263B]">Informações em um só lugar</p><p className="mt-1 text-xs text-[#536579]">Recursos planejados conforme a operação</p></div>
-                  </div>
                 </div>
-                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#e4eaf0] px-5 py-3"><span className="text-xs text-[#536579]">Exemplo ilustrativo de soluções digitais</span><span className="text-[10px] font-bold text-[#15263B]">Sites • E-commerce • Sistemas</span></div>
+                <div className="relative mx-auto -mt-2 h-3 w-[108%] -translate-x-[4%] rounded-b-xl bg-gradient-to-b from-[#c5ced7] via-[#778492] to-[#293541] shadow-[0_18px_25px_rgba(21,38,59,.22)] sm:h-4">
+                  <div className="mx-auto h-1 w-1/5 rounded-b-lg bg-[#65717d]"/>
+                </div>
+                <motion.div animate={{ y: [0, -7, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }} className="absolute -bottom-1 right-0 w-[25%] min-w-[76px] max-w-[125px] rounded-[1.2rem] border-[4px] border-[#202a36] bg-[#0b1119] p-1 shadow-[0_18px_35px_rgba(21,38,59,.3)] sm:-bottom-5 sm:right-2">
+                  <div className="overflow-hidden rounded-[.8rem] bg-[#f5f7fa]">
+                    <div className="h-2 bg-[#15263B] sm:h-3"/><div className="bg-gradient-to-br from-[#15263B] to-[#1687B8] p-2 text-white sm:p-3"><span className="text-[6px] font-bold uppercase sm:text-[8px]">Sua loja online</span><p className="mt-1 text-[9px] font-extrabold leading-tight sm:text-xs">Sua marca. Seus produtos. Suas vendas.</p><div className="mt-2 h-8 rounded bg-white/15 sm:h-12"/></div><div className="grid grid-cols-2 gap-1 p-1"><div className="h-5 rounded bg-[#dce5ed] sm:h-8"/><div className="h-5 rounded bg-[#eaf4ee] sm:h-8"/></div>
+                  </div>
+                </motion.div>
+                <div className="absolute -bottom-12 left-0 rounded-xl border border-[#dce4ec] bg-white/95 px-4 py-3 shadow-lg backdrop-blur sm:-bottom-14 sm:px-5"><p className="text-[10px] font-extrabold text-[#15263B] sm:text-xs">Seu próximo projeto começa aqui</p><p className="mt-1 text-[9px] text-[#536579] sm:text-[11px]">Sites e lojas virtuais sob medida</p></div>
               </motion.div>
             </div>
-
           </div>
         </div>
       </header>
