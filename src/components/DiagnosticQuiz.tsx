@@ -67,7 +67,8 @@ const questions: Question[] = [
       { label: 'Um site institucional ou profissional', value: 'site' },
       { label: 'Uma loja virtual para vender online', value: 'loja' },
       { label: 'Um sistema personalizado para minha empresa', value: 'sistema' },
-      { label: 'Um aplicativo ou plataforma digital', value: 'app' },\n      { label: 'Automatizar processos', value: 'automacao' },
+      { label: 'Um aplicativo ou plataforma digital', value: 'app' },
+      { label: 'Automatizar processos', value: 'automacao' },
       { label: 'Ainda não sei — quero receber uma orientação', value: 'orientacao' },
     ],
   },
@@ -98,7 +99,10 @@ const recommendationFor = (answers: string[]) => {
 
 export function DiagnosticQuiz({ initialInterest = '' }: { initialInterest?: string }) {
   const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState<string[]>(Array(questions.length).fill(''));\n  useEffect(() => {\n    if (initialInterest) setAnswers((current) => current.map((answer, index) => index === 5 ? initialInterest : answer));\n  }, [initialInterest]);
+  const [answers, setAnswers] = useState<string[]>(Array(questions.length).fill(''));
+  useEffect(() => {
+    if (initialInterest) setAnswers((current) => current.map((answer, index) => index === 5 ? initialInterest : answer));
+  }, [initialInterest]);
   const [result, setResult] = useState(false);
   const progress = Math.round(((step + (result ? 1 : 0)) / questions.length) * 100);
   const recommendations = useMemo(() => recommendationFor(answers), [answers]);
