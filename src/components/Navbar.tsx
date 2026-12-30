@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
   };
 
   return (
-    <nav className={`fixed inset-x-0 top-0 z-40 w-full transition-all duration-300 ${isScrolled ? 'border-b border-[#dce4ec] bg-white/95 py-2.5 shadow-[0_12px_40px_rgba(0,0,0,.28)] backdrop-blur-2xl' : 'bg-gradient-to-b from-white/95 to-white/70 py-4'}`}>
+    <nav className={`fixed inset-x-0 top-0 z-40 w-full transition-all duration-300 ${isScrolled ? 'border-b border-[#dce4ec] bg-white/95 py-2.5 shadow-[0_8px_28px_rgba(21,38,59,.12)] backdrop-blur-2xl' : 'bg-gradient-to-b from-white/95 to-white/70 py-4'}`}>
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#inicio" onClick={() => setIsOpen(false)} className="flex shrink-0 items-center rounded-lg focus-visible:outline-none" aria-label="Gencypop — início">
           <Logo iconSize={32} />
@@ -87,8 +87,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
         <div id="mobile-navigation" className="fixed inset-0 top-[72px] z-40 overflow-y-auto border-t border-white/10 bg-white/[.98] px-5 pb-8 pt-5 backdrop-blur-2xl xl:hidden">
           <div className="mx-auto flex max-w-xl flex-col gap-1">
             {navLinks.map((link, index) => (
-              <a key={link.id} href={link.href} onClick={() => setIsOpen(false)} className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-base font-semibold transition ${activeSection === link.id ? 'bg-[#38bdf8]/10 text-[#70d4fb]' : 'text-gray-300 hover:bg-white/[0.05] hover:text-[#15263B]'}`}>
-                <span>{link.name}</span><span className="text-xs text-gray-600">0{index + 1}</span>
+              <a key={link.id} href={link.href} onClick={() => setIsOpen(false)} className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-base font-semibold transition ${activeSection === link.id ? 'bg-[#1687B8]/10 text-[#126b91]' : 'text-[#536579] hover:bg-[#eef3f7] hover:text-[#15263B]'}`}>
+                <span>{link.name}</span><span className="text-xs text-[#68798b]">0{index + 1}</span>
               </a>
             ))}
             <button onClick={handleQuote} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#38bdf8] px-5 py-4 text-sm font-extrabold text-[#06111a]">
