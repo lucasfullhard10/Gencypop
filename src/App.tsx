@@ -8,7 +8,6 @@ import {
   ArrowUpRight,
   Mail,
   MessageCircle,
-  Tag
 } from 'lucide-react';
 
 import { SERVICES, BENEFITS } from './data';
@@ -24,7 +23,30 @@ import { ProjectShowcase } from './components/ProjectShowcase';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
-  const [selectedService, setSelectedService] = useState<Service | null>(null);\n  const [welcomeOpen, setWelcomeOpen] = useState(false);\n  const [welcomeNeed, setWelcomeNeed] = useState('');\n\n  useEffect(() => {\n    if (!sessionStorage.getItem('gencypop-entry-cta-seen')) {\n      const timer = window.setTimeout(() => setWelcomeOpen(true), 900);\n      sessionStorage.setItem('gencypop-entry-cta-seen', '1');\n      return () => window.clearTimeout(timer);\n    }\n  }, []);\n\n  const goToDiagnostic = () => {\n    setWelcomeOpen(false);\n    window.setTimeout(() => document.getElementById('diagnostico')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);\n  };
+  const [selectedService, setSelectedService] = useState<Service | null>(null);
+  const [welcomeOpen, setWelcomeOpen] = useState(false);
+  const [welcomeNeed, setWelcomeNeed] = useState('');
+
+  useEffect(() => {
+    if (sessionStorage.getItem('gencypop-entry-cta-seen')) return;
+    const timer = window.setTimeout(() => setWelcomeOpen(true), 900);
+    sessionStorage.setItem('gencypop-entry-cta-seen', '1');
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    if (!welcomeOpen) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setWelcomeOpen(false);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [welcomeOpen]);
+
+  const goToDiagnostic = () => {
+    setWelcomeOpen(false);
+    window.setTimeout(() => document.getElementById('diagnostico')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+  };
 
   useEffect(() => {
     const isGuide = window.location.pathname.replace(/\/+$/, '') === '/guia-digital';
@@ -66,20 +88,10 @@ export default function App() {
   };
 
   const speakOnWhatsAppGeneral = () => {
-    const rawMsg = 'Olá! Acessei o site da Gencypop e quero conhecer a oferta de boas-vindas. CUPOM GENCYPOP30 — gostaria de consultar as condições do desconto de 30% na criação do meu projeto.';
+    const rawMsg = 'Olá! Acessei o site da Gencypop e gostaria de conversar sobre um projeto digital para minha empresa. Quero entender as opções, escopo, prazo e investimento.';
     const url = `https://api.whatsapp.com/send?phone=5562999977530&text=${encodeURIComponent(rawMsg)}`;
     window.open(url, '_blank', 'noopener,noreferrer');
   };
-
-  const [offerSeconds, setOfferSeconds] = useState(900);
-  useEffect(() => {
-    const key = 'gencypop-welcome-offer-start';
-    let start = Number(localStorage.getItem(key));
-    if (!start || Date.now() - start > 24 * 60 * 60 * 1000) { start = Date.now(); localStorage.setItem(key, String(start)); }
-    const update = () => setOfferSeconds(Math.max(0, 900 - Math.floor((Date.now() - start) / 1000)));
-    update(); const timer = window.setInterval(update, 1000); return () => window.clearInterval(timer);
-  }, []);
-  const timerText = offerSeconds > 0 ? `${String(Math.floor(offerSeconds / 60)).padStart(2, '0')}:${String(offerSeconds % 60).padStart(2, '0')}` : 'Consulte a disponibilidade';
 
   return (
     <div className="min-h-screen bg-[#F5F7FA] text-[#15263B] relative overflow-hidden font-sans">
@@ -132,10 +144,10 @@ export default function App() {
               </motion.p>
 
               {/* Oferta de boas-vindas */}
-              <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-[#28734c]/20 bg-[#eaf4ee] px-4 py-3 text-[#205d3d] shadow-sm">
-                <Tag size={18} />
-                <div><p className="text-sm font-extrabold">Oferta de boas-vindas: 30% OFF</p><p className="text-xs">Use o cupom GENCYPOP30 ao chamar no WhatsApp.</p></div>
-                <span className="ml-auto rounded-lg bg-[#205d3d] px-3 py-1.5 text-xs font-black text-white">{timerText}</span>
+              <div className="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div className="rounded-xl border border-[#dce4ec] bg-white px-4 py-3"><p className="text-sm font-extrabold text-[#15263B]">Projeto sob medida</p><p className="mt-1 text-xs leading-relaxed text-[#536579]">Solução pensada para sua necessidade real.</p></div>
+                <div className="rounded-xl border border-[#dce4ec] bg-white px-4 py-3"><p className="text-sm font-extrabold text-[#15263B]">Escopo transparente</p><p className="mt-1 text-xs leading-relaxed text-[#536579]">Alinhamos entregas, prazo e investimento.</p></div>
+                <div className="rounded-xl border border-[#dce4ec] bg-white px-4 py-3"><p className="text-sm font-extrabold text-[#15263B]">Atendimento próximo</p><p className="mt-1 text-xs leading-relaxed text-[#536579]">Conversa direta para definir o próximo passo.</p></div>
               </div>
 
               {/* Dual CTA Buttons */}
@@ -549,14 +561,44 @@ export default function App() {
         </div>
       </footer>
 
-      {welcomeOpen && (\n        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-[#07111b]/75 p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="entry-cta-title">\n          <motion.div initial={{ opacity: 0, y: 22, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: 0.35 }} className="relative w-full max-w-xl overflow-hidden rounded-3xl border border-white/15 bg-white p-6 shadow-[0_30px_100px_rgba(0,0,0,.4)] sm:p-9">\n            <button onClick={() => setWelcomeOpen(false)} aria-label="Fechar" className="absolute right-4 top-4 rounded-full px-3 py-2 text-xl text-[#536579] hover:bg-[#eef2f6]">×</button>\n            <span className="inline-flex items-center gap-2 rounded-full bg-[#1687B8]/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-widest text-[#126b91]"><Sparkles size={13}/> Gencypop • Soluções digitais</span>\n            <h2 id="entry-cta-title" className="mt-5 text-3xl font-extrabold leading-tight text-[#15263B] sm:text-4xl">O que sua empresa precisa hoje?</h2>\n            <p className="mt-3 text-sm leading-relaxed text-[#536579]">Escolha o que está buscando. Nosso diagnóstico rápido ajuda a entender sua necessidade e leva suas respostas direto para uma conversa no WhatsApp.</p>\n            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">\n              {[{label:'Um site profissional',value:'site'},{label:'Uma loja virtual',value:'loja'},{label:'Um sistema para minha empresa',value:'sistema'},{label:'Automatizar processos',value:'automacao'},{label:'Tenho uma ideia, preciso de orientação',value:'orientacao'}].map((item) => <button key={item.value} onClick={() => setWelcomeNeed(item.value)} className={"rounded-xl border px-4 py-3 text-left text-sm font-bold transition " + (welcomeNeed === item.value ? "border-[#1687B8] bg-[#1687B8]/10 text-[#126b91]" : "border-[#dce4ec] bg-[#f8fafc] text-[#263b50] hover:border-[#1687B8]/50")}>{item.label}</button>)}\n            </div>\n            <button onClick={goToDiagnostic} className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-[#15263B] px-6 py-4 text-sm font-extrabold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#203a55]">Preencher diagnóstico e continuar <ArrowRight size={17}/></button>\n            <button onClick={() => setWelcomeOpen(false)} className="mt-3 w-full py-2 text-xs font-semibold text-[#68798b] hover:text-[#15263B]">Agora não, quero conhecer o site</button>\n            <p className="mt-4 text-center text-[10px] text-[#8290a0]">Diagnóstico gratuito • Sem compromisso • Atendimento pelo WhatsApp</p>\n          </motion.div>\n        </div>\n      )}\n\n      {/* Render Quote Modal overlay element */}
+      {welcomeOpen && (
+        <div
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-[#07111b]/75 p-4 backdrop-blur-md"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="entry-cta-title"
+          onClick={(event) => { if (event.target === event.currentTarget) setWelcomeOpen(false); }}
+        >
+          <motion.div
+            initial={{ opacity: 0, y: 22, scale: 0.97 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.35 }}
+            className="relative w-full max-w-xl overflow-hidden rounded-3xl border border-[#dce4ec] bg-white p-6 shadow-[0_30px_100px_rgba(0,0,0,.4)] sm:p-9"
+          >
+            <button type="button" onClick={() => setWelcomeOpen(false)} aria-label="Fechar janela" className="absolute right-4 top-4 rounded-full px-3 py-2 text-xl text-[#536579] hover:bg-[#eef2f6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1687B8]">×</button>
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#1687B8]/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-widest text-[#126b91]"><Sparkles size={13}/> Gencypop • Soluções digitais</span>
+            <h2 id="entry-cta-title" className="mt-5 text-3xl font-extrabold leading-tight text-[#15263B] sm:text-4xl">O que sua empresa precisa hoje?</h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#536579]">Escolha uma opção para personalizar seu diagnóstico. No final, você poderá enviar suas respostas para conversar com a Gencypop pelo WhatsApp.</p>
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {[{label:'Um site profissional',value:'site'},{label:'Uma loja virtual',value:'loja'},{label:'Um sistema para minha empresa',value:'sistema'},{label:'Automatizar processos',value:'automacao'},{label:'Tenho uma ideia, preciso de orientação',value:'orientacao'}].map((item) => (
+                <button type="button" key={item.value} aria-pressed={welcomeNeed === item.value} onClick={() => setWelcomeNeed(item.value)} className={"rounded-xl border px-4 py-3 text-left text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1687B8] " + (welcomeNeed === item.value ? "border-[#1687B8] bg-[#1687B8]/10 text-[#126b91]" : "border-[#dce4ec] bg-[#f8fafc] text-[#263b50] hover:border-[#1687B8]/50")}>{item.label}</button>
+              ))}
+            </div>
+            <button type="button" disabled={!welcomeNeed} onClick={goToDiagnostic} className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-[#15263B] px-6 py-4 text-sm font-extrabold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#203a55] disabled:cursor-not-allowed disabled:opacity-40">Continuar para o diagnóstico <ArrowRight size={17}/></button>
+            <button type="button" onClick={() => setWelcomeOpen(false)} className="mt-3 w-full py-2 text-xs font-semibold text-[#68798b] hover:text-[#15263B]">Agora não, quero conhecer o site</button>
+            <p className="mt-4 text-center text-[10px] text-[#8290a0]">Diagnóstico gratuito • Sem compromisso • Atendimento pelo WhatsApp</p>
+          </motion.div>
+        </div>
+      )}
+
+      {/* Render Quote Modal overlay element */}
       <QuoteModal
         isOpen={modalOpen}
         onClose={() => setModalOpen(false)}
         selectedService={selectedService}
       />
 
-      <a href={`https://api.whatsapp.com/send?phone=5562999977530&text=${encodeURIComponent('Olá! Quero consultar a oferta de 30% de desconto. CUPOM GENCYPOP30')}`} target="_blank" rel="noopener noreferrer" className="fixed bottom-4 right-4 z-50 flex items-center gap-3 rounded-full bg-[#1f9d55] px-5 py-3.5 text-white shadow-[0_8px_30px_rgba(31,157,85,.35)] transition hover:-translate-y-1 hover:bg-[#187c43] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1f9d55]/30"><MessageCircle size={22}/><span className="text-left"><span className="block text-sm font-extrabold">Ganhe 30% OFF</span><span className="block text-[10px] font-semibold">Chame no WhatsApp • GENCYPOP30</span></span></a>
+      <a href={`https://api.whatsapp.com/send?phone=5562999977530&text=${encodeURIComponent('Olá! Gostaria de conversar sobre uma solução digital para minha empresa.')}`} target="_blank" rel="noopener noreferrer" className="fixed bottom-4 right-4 z-50 flex items-center gap-3 rounded-full bg-[#1f9d55] px-5 py-3.5 text-white shadow-[0_8px_30px_rgba(31,157,85,.35)] transition hover:-translate-y-1 hover:bg-[#187c43] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1f9d55]/30"><MessageCircle size={22}/><span className="text-left"><span className="block text-sm font-extrabold">Pedir orientação</span><span className="block text-[10px] font-semibold">Converse sobre seu projeto</span></span></a>
     </div>
   );
 }
