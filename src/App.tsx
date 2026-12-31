@@ -23,6 +23,7 @@ import { ProjectShowcase } from './components/ProjectShowcase';
 import { SolutionToast } from './components/SolutionToast';
 import { NextLevelSection } from './components/NextLevelSection';
 import { DecisionFAQ } from './components/DecisionFAQ';
+import { SEOServiceSection } from './components/SEOServiceSection';
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -382,6 +383,9 @@ export default function App() {
 
         </div>
       </section>
+
+      {/* Conteúdo semântico de serviços para buscas orgânicas */}
+      <SEOServiceSection />
 
       {/* FAQ de decisão: responde objeções e explica escopo com transparência */}
       <DecisionFAQ onRequestProject={handleOpenQuoteGeneral} />
