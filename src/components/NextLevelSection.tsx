@@ -55,18 +55,18 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
   const active = segments.find((item) => item.id === activeId) ?? segments[0];
 
   return (
-    <section id="proximo-nivel" className="relative overflow-hidden border-y border-[#dce4ec] bg-white py-20 md:py-28">
-      <div className="pointer-events-none absolute -right-32 top-10 h-96 w-96 rounded-full bg-[#1687B8]/[0.06] blur-[100px]" />
-      <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-[#28734c]/[0.05] blur-[100px]" />
+    <section id="proximo-nivel" className="relative overflow-hidden border-y border-[#dce4ec] bg-[#080b10] py-20 md:py-28">
+      <div className="pointer-events-none absolute -right-32 top-10 h-96 w-96 rounded-full bg-[#38bdf8]/[0.09] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-[#8bdc65]/[0.06] blur-[100px]" />
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-12 max-w-3xl text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#1687B8]/15 bg-[#1687B8]/[0.07] px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#126b91] sm:text-xs">
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#1687B8]/15 bg-[#1687B8]/[0.07] px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#8fd2f1] sm:text-xs">
             <Sparkles size={14} /> Inspire-se no que é possível
           </span>
-          <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-[#15263B] sm:text-4xl md:text-5xl">
-            Imagine o próximo nível da <span className="text-[#1687B8]">sua empresa.</span>
+          <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
+            Imagine o próximo nível da <span className="text-[#38bdf8]">sua empresa.</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#536579] sm:text-lg">
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#c2ceda] sm:text-lg">
             Selecione o tipo de negócio e descubra como um site, uma loja online ou um sistema personalizado pode fazer parte da sua rotina.
           </p>
         </div>
@@ -78,16 +78,16 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
               const selected = activeId === segment.id;
               return (
                 <button key={segment.id} type="button" onClick={() => setActiveId(segment.id)} aria-pressed={selected}
-                  className={"group flex items-center gap-4 rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1687B8] " + (selected ? "border-[#1687B8]/45 bg-[#f3f9fc] shadow-[0_10px_28px_rgba(21,38,59,.07)]" : "border-[#dce4ec] bg-white hover:border-[#1687B8]/25 hover:bg-[#f9fbfd]")}>
-                  <span className={"flex h-12 w-12 shrink-0 items-center justify-center rounded-xl transition-colors " + (selected ? "bg-[#15263B] text-white" : "bg-[#eef2f6] text-[#536579] group-hover:bg-[#e4edf4]")}><Icon size={21}/></span>
-                  <span className="min-w-0 flex-1"><span className="block text-sm font-extrabold text-[#15263B]">{segment.label}</span><span className="mt-1 block text-xs text-[#68798b]">{segment.eyebrow}</span></span>
-                  <ArrowRight size={17} className={selected ? "text-[#1687B8]" : "text-[#9aa8b6]"} />
+                  className={"group flex items-center gap-4 rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1687B8] " + (selected ? "border-[#38bdf8]/50 bg-[#111a26] shadow-[0_10px_28px_rgba(0,0,0,.3)]" : "border-white/10 bg-[#101722] hover:border-[#38bdf8]/30 hover:bg-[#141f2d]")}>
+                  <span className={"flex h-12 w-12 shrink-0 items-center justify-center rounded-xl transition-colors " + (selected ? "bg-[#38bdf8] text-[#08111b]" : "bg-white/5 text-[#9eafc2] group-hover:bg-white/10")}><Icon size={21}/></span>
+                  <span className="min-w-0 flex-1"><span className="block text-sm font-extrabold text-white">{segment.label}</span><span className="mt-1 block text-xs text-[#a5b5c7]">{segment.eyebrow}</span></span>
+                  <ArrowRight size={17} className={selected ? "text-[#38bdf8]" : "text-[#71849a]"} />
                 </button>
               );
             })}
           </div>
 
-          <div className="overflow-hidden rounded-[1.75rem] border border-[#dce4ec] bg-[#f5f7fa] shadow-[0_24px_65px_rgba(21,38,59,.12)]">
+          <div className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#101722] shadow-[0_24px_65px_rgba(0,0,0,.35)]">
             <AnimatePresence mode="wait">
               <motion.div key={active.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: .22 }}>
                 <div className="relative overflow-hidden bg-[#15263B] text-white">
@@ -108,18 +108,18 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
                         <h3 className="mt-3 whitespace-pre-line text-2xl font-extrabold leading-tight sm:text-3xl">
                           {active.previewTitle}
                         </h3>
-                        <p className="mt-3 text-xs text-[#c5d4e2]">{active.previewDetail}</p>
-                        <p className="mt-4 text-[9px] text-[#aebfd0]">Visual ilustrativo • Projeto demonstrativo, não é um cliente real</p>
+                        <p className="mt-3 text-xs text-[#d0deeb]">{active.previewDetail}</p>
+                        <p className="mt-4 text-[9px] text-[#b8c8d8]">Visual ilustrativo • Projeto demonstrativo, não é um cliente real</p>
                       </div>
                     </div>
                   </div>
                 </div>
                 <div className="p-6 sm:p-8">
-                  <span className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#1687B8]">Uma possibilidade para o seu negócio</span>
-                  <h3 className="mt-3 text-xl font-extrabold leading-snug text-[#15263B] sm:text-2xl">{active.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#536579]">{active.description}</p>
-                  <div className="mt-5 flex flex-wrap gap-2">{active.features.map((feature) => <span key={feature} className="inline-flex items-center gap-1.5 rounded-full border border-[#dce4ec] bg-white px-3 py-2 text-[11px] font-semibold text-[#34495e]"><Check size={12} className="text-[#28734c]"/>{feature}</span>)}</div>
-                  <button type="button" onClick={() => onRequestProject(active.label, active.description)} className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#15263B] px-6 py-4 text-sm font-extrabold text-white transition hover:-translate-y-0.5 hover:bg-[#203a55] sm:w-auto">
+                  <span className="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#38bdf8]">Uma possibilidade para o seu negócio</span>
+                  <h3 className="mt-3 text-xl font-extrabold leading-snug text-white sm:text-2xl">{active.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-[#c2ceda]">{active.description}</p>
+                  <div className="mt-5 flex flex-wrap gap-2">{active.features.map((feature) => <span key={feature} className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-2 text-[11px] font-semibold text-[#d0deeb]"><Check size={12} className="text-[#8bdc65]"/>{feature}</span>)}</div>
+                  <button type="button" onClick={() => onRequestProject(active.label, active.description)} className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#8bdc65] px-6 py-4 text-sm font-extrabold text-[#08111b] transition hover:-translate-y-0.5 hover:bg-[#a4e984] sm:w-auto">
                     Quero algo assim para minha empresa <ArrowRight size={16}/>
                   </button>
                 </div>
@@ -127,7 +127,7 @@ export function NextLevelSection({ onRequestProject }: { onRequestProject: (name
             </AnimatePresence>
           </div>
         </div>
-        <p className="mt-7 text-center text-xs text-[#8290a0]">Cada solução é adaptada ao objetivo, à rotina e ao orçamento de cada negócio.</p>
+        <p className="mt-7 text-center text-xs text-[#8d9eb1]">Cada solução é adaptada ao objetivo, à rotina e ao orçamento de cada negócio.</p>
       </div>
     </section>
   );
